@@ -1,7 +1,7 @@
 <!doctype html>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Trieste Rental Shortlist · 1 December 2026</title>
+<title>Apartments in Trieste</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Barlow:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
@@ -80,7 +80,7 @@ a{color:var(--accent)}
 a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
 
 /* ---------- masthead ---------- */
-.masthead{padding:48px 0 28px;border-bottom:1px solid var(--ink);}
+.masthead{padding:36px 0 28px;border-bottom:1px solid var(--ink);}
 .kicker{
   font-family:"IBM Plex Mono",ui-monospace,monospace;
   font-size:11px;letter-spacing:.16em;text-transform:uppercase;
@@ -111,7 +111,7 @@ h1 .eur,h2 .eur,.addr .eur{font-family:"Barlow",Arial,sans-serif;font-weight:400
 .brief dd{margin:4px 0 0;font-size:16px;font-weight:500}
 
 /* ---------- generic section ---------- */
-section{margin-top:56px}
+section{margin-top:36px}
 h2{
   font-family:"Bodoni Moda",Georgia,serif;font-weight:400;
   font-size:27px;margin:0 0 6px;letter-spacing:-.005em;
@@ -126,6 +126,21 @@ h2{
 .money p{margin:0 0 14px;max-width:68ch;font-size:15.5px;color:var(--ink-2)}
 .money p:last-child{margin-bottom:0}
 .money strong{color:var(--ink);font-weight:600}
+.requirements{
+  list-style:none;padding:0;margin:18px 0 0;display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;
+  background:var(--surface);border:1px solid var(--line);padding:4px 22px;
+}
+.requirements li{padding:14px 0;border-bottom:1px solid var(--line-soft);font-size:15px}
+.requirements li:nth-last-child(-n+2){border-bottom:0}
+.requirements b{display:block;color:var(--ink);margin-bottom:3px}
+.requirements span{color:var(--ink-2)}
+.research-details{border-top:1px solid var(--line);padding-top:16px;color:var(--ink-2);font-size:14px}
+.research-details summary{cursor:pointer;color:var(--accent);font-weight:500}
+@media(max-width:600px){
+  .requirements{grid-template-columns:1fr}
+  .requirements li:nth-last-child(2){border-bottom:1px solid var(--line-soft)}
+}
 .mathline{
   font-family:"IBM Plex Mono",monospace;font-size:14px;
   background:var(--surface-2);padding:10px 14px;display:inline-block;
@@ -328,6 +343,9 @@ h2{
 .chip.ct{background:var(--ochre-soft);color:var(--ochre)}
 .chip.ct2{background:var(--accent-soft);color:var(--accent)}
 .chip.one{background:var(--surface-2);color:var(--ink-2)}
+.chip{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#ranked{overflow-x:auto}
+#ranked table{min-width:680px}
 .chip.idon-clears{background:var(--moss-soft);color:var(--moss)}
 .chip.idon-tight{background:var(--ochre-soft);color:var(--ochre)}
 .chip.idon-risk{background:var(--rust-soft);color:var(--rust)}
@@ -451,31 +469,26 @@ footer{
 <div class="wrap">
 
 <header class="masthead">
-  <p class="kicker">TRIESTE / HOUSING / 1 DECEMBER 2026</p>
-  <h1>A place to live.<br><em>Not just to stay.</em></h1>
-  <p class="standfirst">Shortlist for a doctoral student and partner. Refreshed 1 December: six portal inventories rechecked, including successful Firefox scans and recovered PCase coverage. New enquiries: private Toti 14 (€450 including condominium, utilities extra) and San Servolo (€650 before utilities). San Lorenzo has cost/bidet risks; PCase bargains carry 2014–2025 dates, not fresh availability. Facebook visible retries sampled all eight groups: 16 posts in affittitrieste plus 153 captures in the other seven (cross-posts included), not exhaustive. New identifiable offers are short lets or under-12-month/over-budget comparisons, not new priority homes. No owner has confirmed the 17 January 2027 start, residenza or certification.</p>
-  <dl class="brief">
-    <div><dt>Priority budget</dt><dd>≈ €600 or less all-in · €700 stretch only</dd></div>
-    <div><dt>Household</dt><dd>Two people · whole flat</dd></div>
-    <div><dt>Required move-in</dt><dd>17 January 2027 · confirm with owner</dd></div>
-    <div><dt>Lease</dt><dd>Registered · residenza for both</dd></div>
-    <div><dt>Source cards</dt><dd>492 source records · 6 inventories, overlapping</dd></div>
-    <div><dt>Cards / research leads</dt><dd>73 research cards · including comparisons, historical and unverified pointers</dd></div>
-  </dl>
+  <p class="kicker">UPDATED 1 DECEMBER 2026</p>
+  <h1>Apartments in Trieste</h1>
+  <p class="standfirst">A rental shortlist for a couple moving to Trieste for a PhD at UNITS.</p>
 </header>
 
-<section>
-  <h2>€600 is the target, not €700 rent</h2>
-  <div class="money">
-    <p><strong>Priority: around €600 or less including bills. €700 is a stretch ceiling, not the target.</strong> Focus on roughly €400–500 rent where possible to leave room for charges and utilities. €550–600 before bills is a conditional enquiry, not a confirmed €600 home. A card’s subtotal is rent plus published condominium charges. Electricity, gas, water, TARI and internet may still be extra; some descriptions claim included bills, notably Via Leghissa (€600), but the exact inclusions, caps and two-person price still need written confirmation. Other bill-inclusive comparisons are over budget.</p>
-    <p><b>27 of 83 research cards have a recorded rent + charges subtotal ≤€700; 28 have unknown rent/charges and 28 exceed €700. 14 recorded subtotals are ≤€600.</b> These counts include historical, excluded-duration and index-only claims, not live suitable homes. Five priority enquiries remain provisional; none has owner-confirmed January availability or actual all-in cost. Unknown costs remain unknown.</p>
-    <p><b>No invented charges.</b> Missing spese remain unknown, sort after known totals inside each size band and stay visible when filtering. No-residenza means exclusion, not a discount. A student-targeted ad is eligible to enquire about, but the student contract needs replacing with a suitable 3+2 or transitorio.</p>
-  </div>
+<section id="requirements">
+  <h2>What we’re looking for</h2>
+  <ul class="requirements">
+    <li><b>Budget</b><span>≈ €600/month all-in; €700 stretch ceiling.</span></li>
+    <li><b>Move-in</b><span>17 January 2027, for at least 12 months.</span></li>
+    <li><b>Home</b><span>Whole flat for two; bedroom + living space preferred. Studios only with compliant area ≥38 m².</span></li>
+    <li><b>Location</b><span>Within 20–25 minutes of UNITS by bus or bike.</span></li>
+    <li><b>Lease</b><span>Registered, non-student contract; residenza for both.</span></li>
+    <li><b>Suitability</b><span>Must qualify for idoneità alloggiativa. Working heating and fibre-ready internet.</span></li>
+  </ul>
 </section>
 
 <section id="filters">
   <h2>Narrow it down</h2>
-  <p class="sectionnote">Filters both map and list. Budget uses rent + published charges, not the full household cost unless bills are explicitly included. Unknown totals stay visible at every budget and are marked; no €55 estimate is added.</p>
+  <p class="sectionnote">Filter the map and list together. Budget means rent + published charges, not all-in cost. Unknown costs and sizes stay visible.</p>
 
   <div class="fbox">
     <div class="frow">
@@ -518,8 +531,8 @@ footer{
 </section>
 
 <section id="ranked">
-  <h2>Budget-first shortlist: around €600 or less</h2>
-  <p class="sectionnote"><b>These five are the priority enquiries, not five confirmed available homes.</b> Aim for approximately €600 all-in; €700 is only a stretch ceiling. Most figures below are rent + condominium, with bills extra. Unknown charges are not assumed affordable. Idoneità, registered lease and residenza remain essential: cheap attic/residential-use risks and unverified older Facebook posts are not promoted. The full card list below starts with these same five in the same order. Remaining near-target plausible leads come next, then pricier comparisons, certification-risk layouts and demoted/historical research leads. Size confidence remains ahead of price within the remaining groups; unknown charges are not treated as affordable. Click a flat for its full card; mapped pin numbers follow the card ranks.</p>
+  <h2>Start here</h2>
+  <p class="sectionnote">Five provisional enquiry leads. Prices are rent + published charges, usually before bills. Select a name for photos and details.</p>
 
   <table class="cov">
     <thead>
@@ -532,7 +545,7 @@ footer{
 <td class="num ok">€550</td>
         <td class="num">1.89 km straight-line</td>
         <td class="part">Tight</td>
-        <td>€550 conservative subtotal, separate bedroom and explicit couple eligibility. <b>The catch:</b> Bills extra; conflicting charges/furnishing fields, room areas, heating, residenza and January start need confirmation.</td>
+        <td>Couples welcome; separate bedroom. <b>The catch:</b> Conflicting charges and furnishing fields; heating unclear.</td>
       </tr>
       <tr>
         <td class="num">2</td>
@@ -540,7 +553,7 @@ footer{
 <td class="num ok">€520</td>
         <td class="num">address withheld / unknown</td>
         <td class="part">Tight</td>
-        <td>€520 subtotal leaves more room for bills than most current leads. <b>The catch:</b> Only 40 m²; living-room areas, bidet, lease and January availability unproven.</td>
+        <td>Private offer with utility headroom. <b>The catch:</b> No separate living room shown; bidet unverified.</td>
       </tr>
       <tr>
         <td class="num">3</td>
@@ -548,7 +561,7 @@ footer{
 <td class="num ok">€450</td>
         <td class="num">address withheld / unknown</td>
         <td class="part">Tight</td>
-        <td>€450 including condominium leaves utility headroom; 40 m² net-area, couple acceptance and suitable lease remain unresolved. <b>The catch:</b> 17 January start, suitable lease, residenza and the full household cost remain to confirm.</td>
+        <td>Condominium included; utilities extra. <b>The catch:</b> Single-tenant wording; couple acceptance and usable area unresolved.</td>
       </tr>
       <tr>
         <td class="num">4</td>
@@ -556,7 +569,7 @@ footer{
 <td class="num ok">€650</td>
         <td class="num">address withheld / unknown</td>
         <td class="ok">Size clears</td>
-        <td>82 m² with bedroom, living room and study, bidet visible in all-gallery review; €650 before bills is a stretch, not a €600 all-in home. <b>The catch:</b> 17 January start, suitable lease, residenza and the full household cost remain to confirm.</td>
+        <td>Bedroom, living room and study. <b>The catch:</b> Only €50 left for bills below the stretch ceiling; transitorio terms.</td>
       </tr>
       <tr>
         <td class="num">5</td>
@@ -564,17 +577,17 @@ footer{
 <td class="num part">€470 + ?</td>
         <td class="num">address withheld / unknown</td>
         <td class="ok">Size clears</td>
-        <td>€470 rent leaves potential headroom for bills; 55 m² and extra small room advertised. <b>The catch:</b> Charges and lease unknown; unusually cheap private offer needs identity/address and live-availability checks before any payment.</td>
+        <td>Extra small room advertised. <b>The catch:</b> Charges unknown; verify unusually cheap private offer.</td>
       </tr>
     </tbody>
   </table>
 
-  <p class="chartfoot">Partial refresh 30 November 2026: Casa/Subito/Risorse inventory; other source checks date to 26–27 November as labelled. No landlord has confirmed availability. Size bands are provisional, not certificates. Confirm registered non-student lease, residenza for both, habitable area, ceiling height, openable windows, bidet and bathroom ventilation. Rent plus published charges excludes utilities unless explicitly stated. Unknown charges stay unknown. Cheap private listings require identity and availability checks before any payment.</p>
+  <p class="chartfoot">No owner has confirmed the January start or suitability. Advertised size is not an idoneità certificate.</p>
 </section>
 
 <section id="map">
   <h2>Where they are</h2>
-  <p class="sectionnote">Only published portal coordinates or geocoded advertised addresses are mapped; private ads withholding their street have no invented pin. Numbers match the list. Portal locations may be approximate and pins are spaced for selection, not surveyed. North is not elevation; distances are straight-line, not walking routes. Select a pin for the detail.</p>
+  <p class="sectionnote">Select a numbered pin to view a flat. Locations are approximate; withheld addresses are not mapped. Campus distances are straight-line to Piazzale Europa 1, not walking routes.</p>
 
   <div class="mapwrap">
     <div class="mapcanvas" style="aspect-ratio:1754/2439">
@@ -707,7 +720,7 @@ footer{
 
 <section>
   <h2>The shortlist</h2>
-  <p class="sectionnote"><b>Budget-first card order:</b> five priority enquiries, other plausible leads, pricier comparisons, certification risks and demoted/historical cards. 83 research cards retained, not 83 suitable available homes. All 6 Toti and 17 San Servolo photos reviewed. San Lorenzo’s full 16-photo gallery shows no separate bidet; price fields conflict, so it is demoted. Four PCase pointers have old 2014–2025 dates and unknown current totals; not fresh bargains. Five crossportal duplicates merged, not counted again. New civics without verified coordinates have no invented pins. Older photos/terms retain their dates; presence does not refresh them. Facebook visible retries reached all eight groups: 16 posts in affittitrieste and 153 captures in the other seven, including cross-posts. Bounded samples, not exhaustive. Delpozzo16 Facebook short-let is excluded for explicit NO RESIDENZA and is not conflated with the differently photographed portal flat at the same address.</p>
+  <p class="sectionnote">83 research cards, including pricier comparisons and historical or excluded leads. Priority enquiries come first. Shared checks are listed <a href="#viewing-checks">below</a>; notes focus on each flat’s differences.</p>
 
   <div class="rows">
 
@@ -718,7 +731,7 @@ footer{
         <p class="addr">Via del Bosco 8</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>47 m²</span><span>2 rooms</span><span>1st floor · no lift</span><span>1-year transitorio</span><span>€550 + utilities</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> <b>30 Nov 2026: present in Casa.it inventory; this checks online advertising, not owner availability. </b>Detail description says <b>furnished, couples welcome, one-year transitorio, €480 + €70</b>. Portal feature fields contradict it by saying unfurnished; verify what stays. Full nine-photo gallery shows a separate bedroom, fitted kitchen and oven; no proof of bidet or extraction. Heating details also need clarification (a stove is visible). Ask whether a longer registered contract can replace the one-year term. Live on both Casa.it and Idealista; this is not an aggregator-only bargain. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. Immobiliare confirms the 47 m² furnished couple-suitable Bosco 8 advert (RE/MAX ref.33641024-86), but says NO condominium charges; Casa description says €70. Retain the conservative €550 subtotal pending written reconciliation, rather than advertise €480 all-in. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Couples welcome; one-year transitorio. Separate bedroom and kitchen with oven. Retain €550 before bills: Casa lists €70 charges, Immobiliare says none. Furnishing fields also conflict. Clarify heating; bidet and bathroom ventilation are not established by photos.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> 47 m² gross; separate bedroom visible, but net habitable room areas, bathroom ventilation and bidet are unverified.</p>
       </div>
       <div class="meta">
@@ -736,7 +749,7 @@ footer{
         <p class="addr">Via dell’Industria — private, civic withheld</p>
         <p class="zone">Trieste · 30 November research</p>
         <p class="specs"><span>40 m² advertised</span><span>2 rooms</span><span>3rd floor · lift not stated</span><span>€520 rent + charges; bills extra</span></p>
-        <p class="note"><b>New private advert, posted 29 Nov; present in 30 Nov Subito inventory and readable detail.</b> €470 + €50 condominium = €520 before autonomous heating, electricity, water/TARI and internet. Description names third floor, large kitchen, double bedroom, storage and a small windowed bathroom. <b>All six photos reviewed:</b> fitted eat-in kitchen with oven, double bed/sofa in bedroom, entrance and a very compact shower/WC/basin bathroom. A bidet is NOT established by the photograph; do not infer absence or compliance. No separate living room demonstrated. Lease duration, residenza, actual furnishing inventory and January start are unpublished. Cheap private offer requires identity/address verification. <b>Required lease start: 17 January 2027; not owner-confirmed.</b> Confirm two adults, at least 12 months, a registered non-student lease, residenza for both and owner cooperation with idoneità. Obtain a measured plan: habitable areas, double bedroom and separate living space, ceilings ≥2.70 m, openable windows ≥1/8; WC, bidet, basin, bath/shower and ventilation. Gross advertised area is not certification. Check fibre and the actual UNITS commute. No owner contacted; no deposit before identity and availability verification.</p>
+        <p class="note">Private third-floor offer: large eat-in kitchen with oven, double bedroom and tiny windowed bathroom. No separate living room demonstrated; bidet unverified in six photos. €520 before bills; lease/furnishing terms unpublished. Verify identity and address.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> 40 m² advertised; separate bedroom and eat-in kitchen but no separate living room established. Need approved plan and measured living/bedroom areas; compact bathroom does not establish bidet compliance.</p>
       </div>
       <div class="meta">
@@ -754,7 +767,7 @@ footer{
         <p class="addr">Via Toti 14 — private budget lead</p>
         <p class="zone">1 Dec 2026 · central Trieste · civic as advertised</p>
         <p class="specs"><span>40 m² advertised · monolocale label; separate kitchen photographed</span><span>2nd floor · no lift · no cellar</span><span>€450 incl. condominium · utilities extra</span><span>All 6 photos reviewed · bidet and oven visible</span></p>
-        <p class="note"><b>1 Dec 2026: live Subito detail and all six published photos checked.</b> Published 30 Nov. Private advert says €450 including condominium expenses, gas/electricity/water extra; €450 is a subtotal, not all-in. It addresses a single referenced tenant (referenziata/o): acceptance of two adults must be asked, not inferred. Advertised as a 40 m² monolocale with 2 structured rooms. Photos show a double bed in the furnished main room, separate narrow kitchen with full oven, entry, and windowed shower bathroom with WC, bidet and basin. No distinct living room or sofa established; furnished/cozy but not an open living layout. No measured plan, habitable-area figure, window-opening measurement or ceiling height supplied. <b>Enquiry only, not a confirmed suitable flat:</b> ask acceptance of a couple, 17 January 2027 start, registered non-student lease ≥12 months, residenza for both, owner cooperation with idoneità and actual annual bills. If certified as monostanza, ≥38 m² must be established under the applicable measurement rules; published gross 40 m² alone is not proof. Verify layout/bedroom/living requirements and ceiling ≥2.70 m, openable windows ≥1/8; photographed fixtures do not certify bathroom ventilation or approval. No landlord contacted.</p>
+        <p class="note">€450 includes condominium, not utilities. Advert addresses one tenant: couple acceptance unconfirmed. Six photos show bed/main room, narrow separate kitchen with oven and windowed bathroom with bidet; no distinct living room. Gross 40 m² does not prove compliant studio area.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> 40 m² advertised studio is near the two-person 38 m² monostanza threshold; usable/certified area and approved layout unknown. All 6 photos show a bidet, shower and window, but no separate living room; height/window compliance unmeasured.</p>
       </div>
       <div class="meta">
@@ -772,7 +785,7 @@ footer{
         <p class="addr">Via San Servolo — civic withheld</p>
         <p class="zone">1 Dec 2026 · live Immobiliare detail</p>
         <p class="specs"><span>82 m² · bedroom + living room + study</span><span>2nd floor · no lift · autonomous gas heat</span><span>€650 rent + condominium · utilities extra</span><span>Transitorio 6–18 months · ≥12 months to agree</span></p>
-        <p class="note"><b>New 1 Dec PartnerServizi ref.1061: €600 + €50 = €650 before utilities.</b> Immediately available according to the ad, utilities already active; neither proves it can be reserved for 17 January. Exclusively transitorio 6–18 months or student: a ≥12-month non-student transitorio is within the advertised range but must be agreed with a lawful temporary reason and residenza for both. Second floor without lift, autonomous gas heating, air conditioning. <b>All 17 photos reviewed:</b> genuine double bedroom, separate sofa living room, fitted eat-in kitchen with full oven, separate windowed study, laundry/storage and shower bathroom with WC, bidet and basin; bathroom window visible inside shower. Good space for a couple on published evidence, not an idoneità certificate. Dropped/finished ceilings must be measured, not estimated from photos. Budget is tight: only €50 remains under the €700 stretch for utilities/TARI/internet; request actual annual bills. €1,200 deposit advertised; agency fee not stated. Civic withheld, so no fabricated pin. No landlord contacted. Ask 17 January 2027 start, acceptance of two adults, registered ≥12-month non-student lease, both residenze and owner cooperation with idoneità. Published area is not certified habitable area: approved room areas/use, ceiling ≥2.70 m and openable window area ≥1/8 need measurement.</p>
+        <p class="note">Bedroom, living room, study and eat-in kitchen with oven; bidet/window visible in 17 photos. Non-student transitorio 6–18 months advertised; agree a lawful ≥12-month term. €650 before bills leaves only €50 below stretch ceiling. €1,200 deposit; agency fee unknown. Measure dropped ceilings.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> 82 m² multi-room advert and all 17 photos establish separate bedroom, living room, kitchen, study and a bidet/windowed shower bathroom. Room areas, heights and window measurements still require certification.</p>
       </div>
       <div class="meta">
@@ -790,7 +803,7 @@ footer{
         <p class="addr">Near Centro Commerciale Giulia — street withheld</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>55 m²</span><span>3 advertised rooms</span><span>4th floor · lift unknown</span><span>Balcony</span><span>€470 + unknown charges</span></p>
-        <p class="note"><b>30 Nov 2026: present in Subito inventory; this checks online advertising, not owner availability. </b>Private ad describes dining room with balcony, kitchenette, bedroom, small second room, bathroom and WC; heat pump, energy label A3 claimed. Three-photo gallery checked, but it does not show the kitchen or all bathroom fixtures. <b>No charges, lease type, exact street or residenza terms published.</b> €470 is rent only. The low price must be verified with the advertiser, not celebrated as a confirmed deal. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Dining room with balcony, kitchenette, bedroom and small extra room advertised. €470 is rent only; charges, lease and exact street unpublished. Three photos do not establish kitchen or bathroom fittings. Verify advertiser identity and address before payment.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> 55 m² and three advertised rooms provide a plausible size margin, not proof of net habitable areas. Three photos do not establish the full bathroom specification.</p>
       </div>
       <div class="meta">
@@ -810,7 +823,7 @@ footer{
         <p class="addr">Via dell’Istria 34</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>66 m² advertised</span><span>3 rooms</span><span>3°</span><span>€500 rent · charges unknown</span></p>
-        <p class="note">66 m², third floor without lift. €500 rent; condominium charges not published. Renovated all-electric flat advertised A1, with a new fitted kitchen and dishwasher but no refrigerator or other furniture. Bedroom plus extra study; do not assume fully furnished or zero bills. Agent recommends 6 kW electricity supply; ask fixed charges, consumption and tenant insurance costs. Gallery shows a fitted kitchen/oven, empty rooms, balcony and windowed bathroom with shower and apparent bidet. An older gas meter/pipe is also pictured: reconcile that with the all-electric claim. Advert says immediately free, not that a 17 January start is accepted. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Renovated, largely unfurnished: fitted kitchen/dishwasher but no refrigerator. Bedroom plus study, balcony and windowed bathroom. Charges unknown. Check 6 kW supply costs and reconcile the all-electric claim with a photographed gas pipe/meter.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> 66 m² multi-room makes area plausible, but net bedroom/room areas and bathroom compliance are unverified.</p>
       </div>
       <div class="meta">
@@ -828,7 +841,7 @@ footer{
         <p class="addr">Via di Cologna 4</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>45 m²</span><span>2 rooms</span><span>6th floor · lift</span><span>3+2 or student advertised</span><span>€550 incl. central heat; other bills extra</span></p>
-        <p class="note"><b>30 Nov: still in Risorse inventory and detail readable. Photo observations below date to 26 Nov; no new gallery review or landlord confirmation.</b> Still in the actual Risorse inventory; full 14-image gallery checked with <b>no AFFITTATO watermark seen</b>. €130 includes central heating; 3+2 is explicitly offered as an alternative to a student lease. However the ad dates to <b>June 2023</b>: online presence does NOT confirm availability. Confirm directly with TAM before pursuing; this cheap and old lead is high-risk for staleness. Kitchen has an oven in the photos. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Old June 2023 advert, still in Risorse inventory. A 3+2 alternative is explicit; €130 charges include central heating. No let watermark in the 26 Nov gallery review. Confirm availability directly with TAM before pursuing this unusually cheap lead.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> 45 m² with a separate habitable kitchen and bedroom; usable room sizes still need measuring. Full gallery shows bidet, bath, basin and bathroom window.</p>
       </div>
       <div class="meta">
@@ -848,7 +861,7 @@ footer{
         <p class="addr">Via della Vittoria — civic withheld</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>38 m²</span><span>Kitchen + day/night room</span><span>1st floor</span><span>Student/foresteria terms to change</span><span>€600 + utilities</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> <b>30 Nov 2026: present in Casa.it inventory; this checks online advertising, not owner availability. </b>SpazioCasa ref.25219; €600 rent + charges, first floor. Kitchen is separate but living and sleeping share a room. Advertised only for students or foresteria: the doctoral tenant is eligible to enquire, but <b>must request 3+2 or a suitable registered transitorio instead of a student contract</b>, and obtain acceptance of the couple and residenza. No automatic legal rejection solely for student targeting. All 15 photos reviewed. They show an eat-in kitchen, seating area and a small sleeping area; this is more ambiguous than the day/night-room description. No bathroom photo establishes fixtures. Request the approved plan and precise bed/room dimensions rather than assuming the portal two-room count settles the layout. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Separate kitchen but combined living/sleeping room; layout ambiguous in 15 photos. Student/foresteria offer needs a non-student alternative and couple acceptance. Bathroom fixtures unverified; request a measured plan.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> 38 m² gross with separate kitchen plus one day/night room. Portal two-room label does not establish two living rooms; measure net areas and ask the Comune how the layout is classified.</p>
       </div>
       <div class="meta">
@@ -866,7 +879,7 @@ footer{
         <p class="addr">Via Adolfo Leghissa 3</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>45 m² advertised</span><span>1 room</span><span>1°</span><span>€600 rent + published charges</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> 45 m² advertised open-space monovano, first floor; lift not stated. Private €600 advert explicitly says condominium, electricity, water etc. all included, and explicitly mentions a bidet. Obtain a written list of included bills, heating/TARI/internet, caps and two-person price. Full gallery shows a sofa-bed and a tiny kitchenette with portable cooking plates; no full-size oven is established. Do not mistake the low price for a normal separate-bedroom kitchen layout. Lease type, lawful residenza and 17 January start are silent. A studio is eligible only if at least 38 m² compliant one-room area for TWO is established. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Advert claims bills included at €600: get written inclusions, caps and two-person price. Sofa-bed and tiny kitchenette with portable plates; no full oven established. Bidet mentioned, but lease terms unpublished. Studio area must be verified for two.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> 45 m² gross one-room: measured compliant net one-room area must be ≥38 m²; bidet is stated, not proof of all bathroom or ventilation requirements.</p>
       </div>
       <div class="meta">
@@ -884,7 +897,7 @@ footer{
         <p class="addr">Via dei Giuliani 4</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>44 m² advertised</span><span>2 rooms</span><span>3°</span><span>€620 rent + published charges</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> 44 m², third floor without lift; separate double bedroom, living room/kitchen and windowed shower bathroom. €550 + €70 = €620; Wi-Fi included, ask which other costs are extra. Twelve-month transitorio; ask acceptance of a couple, documented temporary reason, residenza and a longer appropriate lease. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Separate bedroom and living/kitchen; windowed shower bathroom. Twelve-month transitorio; couple acceptance and lawful temporary reason need agreement. Wi-Fi included; other utility coverage unclear.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> 44 m² gross leaves a modest margin for two; measure usable bedroom and habitable areas.</p>
       </div>
       <div class="meta">
@@ -902,7 +915,7 @@ footer{
         <p class="addr">Via dei Giuliani — civic number withheld</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>59 m²</span><span>1 main room + separate kitchen</span><span>2nd floor</span><span>€700 + utilities</span><span>Transitorio / foresteria</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> <b>30 Nov 2026: present in Casa.it inventory; this checks online advertising, not owner availability. </b>SpazioCasa ref.25249, newly posted on 26 November; description explicitly considers a <b>couple</b>. Separate eat-in kitchen, large combined living/sleeping room, second floor. <b>Transitorio or foresteria only</b>; negotiate a registered transitorio for this household and confirm duration/residenza. €700 is rent + charges before autonomous heating and other bills.  Full 16-photo gallery reviewed: kitchen with oven, a combined day/night room with a double bed and sofa, plus laundry area. Bathroom fixtures are not adequately shown; no certification inference from their absence in the gallery. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Couples considered; separate eat-in kitchen, combined living/sleeping room. Transitorio or foresteria only: confirm a suitable residential term. €700 subtotal excludes heating and bills. Bathroom fixtures not established in the 16-photo review.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> 59 m² advertised with a separate kitchen and large day/night room: enough published gross area to investigate; do not assume it is the older Giuliani 34 unit.</p>
       </div>
       <div class="meta">
@@ -920,7 +933,7 @@ footer{
         <p class="addr">Via della Guardia — civic withheld</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>65 m² advertised</span><span>2 rooms</span><span>3°, con ascensore</span><span>€700 rent + published charges</span></p>
-        <p class="note">65 m², third floor with lift, furnished, double bedroom, living areas, kitchenette, enclosed balcony, storage and covered parking. €550 + €150 = €700 including advertised heating and water, but electricity, cooking gas, TARI and internet are not stated as included. Lease and January start unconfirmed; no €700 all-in claim. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Furnished, with enclosed balcony and covered parking. Published charges include heating and water; electricity, cooking gas, TARI and internet remain extra or unclear. Lease terms unpublished.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> 65 m² multi-room layout is plausible subject to measured net rooms and compliance.</p>
       </div>
       <div class="meta">
@@ -938,7 +951,7 @@ footer{
         <p class="addr">Via Girolamo Muzio 5</p>
         <p class="zone">San Vito · published address geocoded, not surveyed</p>
         <p class="specs"><span>~50 m² · separate bedroom + kitchen/living</span><span>3rd floor · no lift</span><span>New Imm: €630 + €70 = €700 before bills</span><span>Older Idealista/Subito: €690 rent; price conflict</span></p>
-        <p class="note"><b>1 Dec Facebook follow-up:</b> a 28 Nov Antica Trieste San Vito video advertises a bilocale with condominium parking but no street, price, area or lease in the post. It may be this Muzio offer; identity is unconfirmed, so it is retained here as a related research pointer, not counted as another flat or used to refresh any terms. <b>30 Nov new Immobiliare advert: €630 rent + €70 condominium = €700 before utilities.</b> Older Idealista/Subito still advertise €690 rent; obtain agency confirmation of the actual offer and identity. Strong probable crossportal match: Antica Trieste, Muzio 5, ~50 m², third floor/no lift and matching description. Do not count twice. New description explicitly welcomes couples. Furnished separate bedroom and kitchen/living; optional cellar costs extra and courtyard parking rotates. Heating is inconsistent: earlier Subito said autonomous, new structured field says absent; clarify installation and winter costs. Earlier 16-photo review is dated 27 Nov, not a review of the new 20-photo gallery; bathroom/bidet not established. At €700 before bills it is not a budget priority. Lease duration and residenza unpublished. <b>Required start 17 January 2027; no owner confirmation.</b> Confirm two adults, registered non-student lease ≥12 months, residenza for both, owner cooperation with idoneità, measured living/bedroom areas, ceilings ≥2.70 m, openable windows ≥1/8 and WC/bidet/basin/shower plus bathroom ventilation. Advertised gross m² do not certify compliance. No landlord contacted.</p>
+        <p class="note">New advert €700 before bills conflicts with older €690 rent. Couples welcome; furnished bedroom plus living/kitchen, rotating parking. Heating fields conflict; bathroom unverified. Related Facebook video is only a possible match, not fresh terms. New 20-photo gallery unreviewed.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Approximately 50 m² with a separate bedroom and kitchen/living is a plausible size lead, not certification. Field says 60 m²/1 room; measured plan and all bathroom details remain unverified.</p>
       </div>
       <div class="meta">
@@ -958,7 +971,7 @@ footer{
         <p class="addr">Pendice dello Scoglietto 5/5</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>72 m² advertised</span><span>2 rooms</span><span>1°</span><span>€703 rent + published charges</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> 72 m² furnished, first floor without lift; separate double bedroom, living room with balcony, kitchen/tinello and windowed shower bathroom. Explicit 3+2, but €640 + €63 = €703 BEFORE utilities. Stable employment/income guarantees preferred: ask whether doctoral stipend and guarantor are accepted. Attractive layout, not an all-in €700 fit. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Separate bedroom, living room and kitchen; 3+2 advertised. Already over the ceiling before bills. Confirm whether a doctoral stipend and guarantor meet the income requirements.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Multi-room 72 m² is a plausible area lead; all measured certification requirements remain open.</p>
       </div>
       <div class="meta">
@@ -977,7 +990,7 @@ footer{
         <p class="addr">Via dei Moreri 10</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>74 m² advertised</span><span>2 rooms</span><span>3°, con ascensore</span><span>€705 rent + published charges</span></p>
-        <p class="note">74 m² cadastral, 62.75 m² useful per previous energy certificate; third floor with lift, separate bedroom, living room and full kitchen with oven. €630 + about €75 = €705 before bills and approximately €200/year TARI. Only 1–18-month transitorio, explicitly no 3+2/4+4; require temporary reason and residenza confirmation. Agency commission 15% + VAT of rent over the WHOLE term, minimum €400 + VAT. For 18 months: €2,075.22 including 22% VAT. Previous APE expired 23 August 2026; request renewed certificate. Photos disclosed as AI-tidied and perspective/light-corrected, not neutral survey evidence. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Separate bedroom, living room and full kitchen. Transitorio only, 1–18 months. Agency fee is 15% + VAT of rent over the entire term (€2,075.22 for 18 months); TARI about €200/year extra. Request renewed APE. Photos are disclosed as AI-tidied.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Published useful area is encouraging; net habitable-room sizes and compliance remain to verify.</p>
       </div>
       <div class="meta">
@@ -996,7 +1009,7 @@ footer{
         <p class="addr">Via Conti — SpazioCasa ref.25228</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>56 m²</span><span>2 rooms</span><span>2nd floor · lift</span><span>€710 + utilities</span><span>Transitorio / foresteria</span></p>
-        <p class="note"><b>1 Dec 2026: live Immobiliare detail rechecked; same agency reference/layout, linked here rather than counted as a new flat. Advertised cost and transitorio/foresteria restrictions remain unchanged. No owner confirmation.</b> <b>30 Nov: original Subito link returns 410. A probable repost (ref.25258, formerly 25228) appears at €650 + €60, same agency, 56 m², second floor/lift and matching description. Provisionally keep one card rather than count twice; agency must confirm identity.</b> Second floor with lift, autonomous heating; <b>transitorio/foresteria only</b>. €710 before utilities, so not a €700 total. Do not merge with the separate private €600 renovation ad near Via dei Leo. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Probable repost of SpazioCasa ref.25228 as 25258; identity needs agency confirmation. Second floor with lift, autonomous heat; transitorio/foresteria only. €710 before bills. Original Subito link is gone; Immobiliare detail rechecked 1 Dec.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> 56 m² with separate double bedroom and living/kitchen is plausible on gross area, subject to measurements and full fixtures check.</p>
       </div>
       <div class="meta">
@@ -1016,7 +1029,7 @@ footer{
         <p class="addr">Via Massimo d’Azeglio 22</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>80 m²</span><span>4 rooms</span><span>2nd floor</span><span>Annual contract</span><span>€730 + utilities</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> <b>30 Nov 2026: present in Casa.it inventory; this checks online advertising, not owner availability. </b>Annual lease advertised as ideal for researchers, available from November. Separate kitchen, living room, bedroom and small bedroom. €730 before utilities; ask if longer term/residenza can be agreed.  All 13 photos reviewed: separate double bedroom, kitchen with oven, living room and a windowed bathroom with bidet, WC and shower. No clear second-small-bedroom photograph; request plan and exact furnishing inventory. Height remains unmeasured. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Annual lease aimed at researchers. Separate bedroom, living room and kitchen with oven; bidet and bathroom window visible. Advertised small second bedroom not clearly shown in the 13-photo gallery. Over budget before bills.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Published floor area and separate bedroom(s) make size plausible, not certified. Net room sizes, height and all bathroom requirements remain to verify.</p>
       </div>
       <div class="meta">
@@ -1035,7 +1048,7 @@ footer{
         <p class="addr">Via Angelo Emo 47</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>56 m² advertised</span><span>3 rooms</span><span>2 piani: Seminterrato, 2°</span><span>€740 rent + published charges</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> 56 m² · one bedroom, separate living room and eat-in kitchen; second floor without lift. Balcony. €690 + €50 = €740 before autonomous utilities, so over budget. Structured floor field also includes a basement: clarify whether that is an accessory space, rather than assume the dwelling is below ground. Lease, residenza and January start silent. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Separate living room, bedroom and eat-in kitchen, plus balcony. €740 before bills. Clarify the structured basement field: it may describe an accessory, not the dwelling. Lease terms unpublished.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Separate living room and bedroom make size plausible, subject to net areas and measurements.</p>
       </div>
       <div class="meta">
@@ -1054,7 +1067,7 @@ footer{
         <p class="addr">Via San Marco 57 (portal 55–61)</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>60 m²</span><span>2 rooms</span><span>2nd floor · lift</span><span>Canone concordato</span><span>€750 + utilities</span></p>
-        <p class="note">Explicit canone concordato, cedolare secca, €1,500 deposit and €1,500 agency fee. Researchers with parental income guarantees considered. Description specifies autonomous gas heating, contrary to Idealista’s no-heating feature. Windowed bathroom. Over budget before utilities; verify contract duration and residenza. All 38 source photos reviewed: separate living room, double bedroom, kitchen with oven, autonomous boiler and windowed bathroom with WC, bidet and shower are visible. Actual height and net habitable areas remain unmeasured. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. Immobiliare Savino ref.1785 confirms €700+€50 and income/parental guarantees for students/researchers. Description says second floor but structured field says first; heating expenses additionally listed €600/year. Clarify whether that is an estimate or another charge; do not assume €750 is all-in. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Canone concordato; researchers with parental guarantees considered. Deposit and agency fee €1,500 each. Photos show autonomous boiler and complete windowed bathroom, contradicting a no-heating field. Clarify the additional €600/year heating figure and conflicting floor numbers.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Published floor area and separate bedroom(s) make size plausible, not certified. Net room sizes, height and all bathroom requirements remain to verify.</p>
       </div>
       <div class="meta">
@@ -1073,7 +1086,7 @@ footer{
         <p class="addr">Via Venier — civic withheld</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>53 m²</span><span>2 rooms</span><span>3rd floor · no lift</span><span>Central heating</span><span>€750 + other bills</span></p>
-        <p class="note"><b>1 Dec 2026: live Immobiliare detail rechecked; same agency reference/layout, linked here rather than counted as a new flat. Advertised cost and transitorio/foresteria restrictions remain unchanged. No owner confirmation.</b> <b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> <b>30 Nov 2026: present in Casa.it inventory; this checks online advertising, not owner availability. </b>Living room with kitchenette, terrace, double bedroom. Transitorio/foresteria only. €120 charges, subject to adjustment; clarify heating coverage.  All 19 photos reviewed: a fitted kitchenette with oven, separate double bedroom and windowed bathroom are visible. This does not certify room sizes or all bathroom requirements. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Separate bedroom, kitchenette with oven and terrace. Transitorio/foresteria only. €120 charges are adjustable; confirm heating coverage. Windowed bathroom visible, but fixtures and room dimensions remain unverified.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Published floor area and separate bedroom(s) make size plausible, not certified. Net room sizes, height and all bathroom requirements remain to verify.</p>
       </div>
       <div class="meta">
@@ -1092,7 +1105,7 @@ footer{
         <p class="addr">Via del Rivo 3</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>55 m² advertised</span><span>2 rooms</span><span>1° piano</span><span>€750 rent + published charges</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> Description says 50 m² but portal surface field says 55 m². First-floor furnished flat, living room/kitchenette, double bedroom, shower bathroom and terrace. €700 + €50 = €750 before autonomous utilities. Lease type, residenza and January acceptance unconfirmed. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Furnished bedroom plus living/kitchen and terrace. Description says 50 m²; portal field says 55 m². €750 before autonomous utilities; lease terms unpublished.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Separate bedroom and 50–55 m² gross make size plausible; measure rather than accept contradictory floor areas.</p>
       </div>
       <div class="meta">
@@ -1111,7 +1124,7 @@ footer{
         <p class="addr">Via dei Porta 3</p>
         <p class="zone">30 Nov Chrome follow-up · address as published</p>
         <p class="specs"><span>60 m² advertised</span><span>2 rooms</span><span>No lift / not established</span><span>€750 subtotal; remaining bills extra</span></p>
-        <p class="note"><b>€700 + about €50 condominium = €750 before bills.</b> Furnished 60 m², first floor/no lift; separate living/kitchen and double bedroom, induction/oven/extractor, dishwasher/washer, windowed shower bathroom and inverter AC advertised. No full-gallery review: bidet and measurements not established. Lease duration/residenza not published. Above ceiling, not an affordable recommendation. <b>Required start 17 January 2027; no owner confirmation.</b> Confirm two adults, registered non-student lease ≥12 months, residenza for both, owner cooperation with idoneità, measured living/bedroom areas, ceilings ≥2.70 m, openable windows ≥1/8 and WC/bidet/basin/shower plus bathroom ventilation. Advertised gross m² do not certify compliance. No landlord contacted.</p>
+        <p class="note">Furnished separate bedroom and living/kitchen; oven, dishwasher, washer and AC advertised. €750 before bills. Lease terms unpublished; full gallery and bidet unverified.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Published gross size/layout only. Approved measured plan, bedroom/living areas, height/window and bathroom fixtures require verification; full gallery not reviewed.</p>
       </div>
       <div class="meta">
@@ -1129,7 +1142,7 @@ footer{
         <p class="addr">Via dell’Agro — civic withheld</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>82 m² advertised</span><span>3 rooms</span><span>7°, con ascensore</span><span>€770 rent + published charges</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> 82 m² advertised; description says about 80 m² internal plus two balconies. Three bedrooms and separate kitchen, seventh floor with lift. €700 + €70 = €770 before utilities/TARI. Advert targets female university/doctoral/specialisation students with a cumulative 24-month student lease and parental guarantees. Doctoral student audience is eligible to enquire, but a couple and a suitable non-student contract must be accepted; do not take the proposed student contract as compatible with required residenza. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Three bedrooms and separate kitchen, two balconies. Advert targets female students with a cumulative 24-month student lease and parental guarantees. Ask whether a couple and non-student alternative are accepted. €770 before bills.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Published internal areas and multiple bedrooms are plausible; not a certificate.</p>
       </div>
       <div class="meta">
@@ -1148,7 +1161,7 @@ footer{
         <p class="addr">Via dell’Istria 108 / 110/5 — portals disagree</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>94 m²</span><span>3 rooms</span><span>2nd floor · lift</span><span>Two balconies</span><span>€780 + other bills</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> <b>30 Nov 2026: present in Casa.it inventory; this checks online advertising, not owner availability. </b>Two bedrooms plus living room and eat-in kitchen, windowed bathroom, central heating. Charges €90; clarify which heating/water costs they cover. Lease type and residenza silent. Good space comparison, not a €700 fit. All 23 source photos reviewed: separate double bedroom, twin bedroom, living room, kitchen and windowed bathroom with WC, bidet and shower are visible. Strong layout evidence, but the cost already exceeds budget. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. Immobiliare Urban ref.2943 reports civic 110/5 versus Casa’s 108 for the matching 94 m², €690+€90, two-balcony layout. Count as one likely matching offer, but exact civic must be reconciled. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Two bedrooms, separate living room and eat-in kitchen; complete windowed bathroom visible. €780 before bills; clarify heating coverage. Likely duplicate advertised at civics 108 and 110/5—exact address unresolved.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Published floor area and separate bedroom(s) make size plausible, not certified. Net room sizes, height and all bathroom requirements remain to verify.</p>
       </div>
       <div class="meta">
@@ -1167,7 +1180,7 @@ footer{
         <p class="addr">Viale d’Annunzio area — civic withheld</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>81 m²</span><span>3 rooms</span><span>4th floor · lift</span><span>Two terraces</span><span>€780 + utilities</span></p>
-        <p class="note"><b>1 Dec 2026: live Immobiliare detail rechecked; same agency reference/layout, linked here rather than counted as a new flat. Advertised cost and transitorio/foresteria restrictions remain unchanged. No owner confirmation.</b> <b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> <b>30 Nov 2026: present in Casa.it inventory; this checks online advertising, not owner availability. </b>Two bedrooms, living room, eat-in kitchen, two separate services. Transitorio for work or foresteria only. Above budget before utilities; household contract eligibility needs clarification. All 23 photos reviewed: two separate bedrooms, living room and eat-in kitchen with oven; bathroom photos show WC and bidet plus a separate shower/basin area. No measured height or usable areas. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Two bedrooms, living room, eat-in kitchen with oven and separate bathroom facilities; bidet visible. Transitorio for work or foresteria only: household eligibility needs agreement. Over budget before bills.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Published floor area and separate bedroom(s) make size plausible, not certified. Net room sizes, height and all bathroom requirements remain to verify.</p>
       </div>
       <div class="meta">
@@ -1186,7 +1199,7 @@ footer{
         <p class="addr">Via dei Leo / Via Conti</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>60 m²</span><span>6th floor · lift</span><span>€690 + €110 = €800 before bills</span><span>Central heating; coverage unconfirmed</span></p>
-        <p class="note"><b>30 Nov fresh Immobiliare detail: €690 rent + €110 condominium = €800 before other bills.</b> Older Subito/26 Nov advert said €600 rent; retain the crossportal price discrepancy and confirm actual terms with owner. Same private Conti 8 / Leo-corner, sixth floor/lift and renovation/furnishing description; distinct from SpazioCasa second-floor Conti. December completion remains a promise, not evidence work is finished or January availability confirmed. Central heating is metered; exact charge coverage and reconciliation unknown. Earlier six-photo review is dated 26 Nov; new advert displays five, not freshly reviewed. Already over ceiling before extra bills. <b>Required start 17 January 2027; no owner confirmation.</b> Confirm two adults, registered non-student lease ≥12 months, residenza for both, owner cooperation with idoneità, measured living/bedroom areas, ceilings ≥2.70 m, openable windows ≥1/8 and WC/bidet/basin/shower plus bathroom ventilation. Advertised gross m² do not certify compliance. No landlord contacted.</p>
+        <p class="note">30 Nov advert asks €800 before bills, conflicting with older €600 rent. December renovation completion is unverified. Metered central heating; charge coverage unclear. Distinct from the second-floor SpazioCasa Conti offer. New gallery not reviewed.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> 60 m² and a separate bedroom on the advertised plan give a plausible size margin. Bathroom photo shows a bidet and window; room measurements and height remain unknown.</p>
       </div>
       <div class="meta">
@@ -1206,7 +1219,7 @@ footer{
         <p class="addr">Via Roncheto — civic withheld</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>74 m²</span><span>2 advertised rooms</span><span>3rd floor · lift</span><span>Terrace</span><span>€800 + other bills</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> <b>30 Nov 2026: present in Casa.it inventory; this checks online advertising, not owner availability. </b>Separate kitchen, living room and bedroom, central heating. €150 charges subject to adjustment. Large enough to investigate but clearly outside budget before other bills; lease/residenza not stated. Captured gallery reviewed: separate living room and bedroom, eat-in kitchen and balcony. Not every source image downloaded successfully; bathroom fixture compliance remains unestablished. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Separate kitchen, living room, bedroom and balcony. Central heating; €150 adjustable charges. Outside budget before other bills. Gallery capture incomplete; bathroom fixtures unverified.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Published floor area and separate bedroom(s) make size plausible, not certified. Net room sizes, height and all bathroom requirements remain to verify.</p>
       </div>
       <div class="meta">
@@ -1225,7 +1238,7 @@ footer{
         <p class="addr">Via del Caravaggio — civic withheld</p>
         <p class="zone">30 Nov Chrome follow-up · address as published</p>
         <p class="specs"><span>60 m² advertised</span><span>3 rooms</span><span>Lift</span><span>€800 subtotal; remaining bills extra</span></p>
-        <p class="note"><b>Current inventory card: €700 + €100 including heating and parking = €800 before remaining bills.</b> 60 m², first floor/lift, living/kitchen, balcony, two bedrooms and bathroom advertised. Seasonal label alone does not establish an unsuitable duration; exact lease/residenza terms remain unpublished in captured card. Detail/full gallery not reviewed. Above ceiling, retained only as comparison. <b>Required start 17 January 2027; no owner confirmation.</b> Confirm two adults, registered non-student lease ≥12 months, residenza for both, owner cooperation with idoneità, measured living/bedroom areas, ceilings ≥2.70 m, openable windows ≥1/8 and WC/bidet/basin/shower plus bathroom ventilation. Advertised gross m² do not certify compliance. No landlord contacted.</p>
+        <p class="note">Inventory-only comparison: two bedrooms, living/kitchen and balcony. €800 includes heating and parking, remaining bills extra. Seasonal label does not establish duration. Detail and full gallery unreviewed.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Published gross size/layout only. Approved measured plan, bedroom/living areas, height/window and bathroom fixtures require verification; full gallery not reviewed.</p>
       </div>
       <div class="meta">
@@ -1243,7 +1256,7 @@ footer{
         <p class="addr">Rotonda del Boschetto / Strada di Guardiella</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>75 m²</span><span>2 advertised rooms</span><span>4th floor · lift</span><span>Terrace</span><span>€820 + other bills</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> <b>30 Nov 2026: present in Casa.it inventory; this checks online advertising, not owner availability. </b>Separate kitchen, living room and bedroom, central heating. €150 charges subject to adjustment. Current source, but not a budget fit. Lease/residenza and exact civic number unknown. All 21 photos reviewed: separate living room, double bedroom and eat-in kitchen, plus windowed shower bathroom. Photos do not substitute for measured height or the full required fixtures checklist. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Separate living room, double bedroom and eat-in kitchen; windowed shower bathroom. Central heating with €150 adjustable charges. Over budget; exact civic and lease terms unpublished.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Published floor area and separate bedroom(s) make size plausible, not certified. Net room sizes, height and all bathroom requirements remain to verify.</p>
       </div>
       <div class="meta">
@@ -1262,7 +1275,7 @@ footer{
         <p class="addr">Via Udine 73</p>
         <p class="zone">30 Nov Chrome follow-up · address as published</p>
         <p class="specs"><span>80 m² advertised</span><span>3 rooms</span><span>Lift</span><span>€850 subtotal; remaining bills extra</span></p>
-        <p class="note"><b>€700 + €150 including heating = €850 before remaining bills.</b> Deduplicated strong crossportal match: same address, 80 m², first floor/lift, furnished. Living/kitchen, double bedroom, second bedroom, windowed bathroom and storage advertised; faces shared garden. Canone concordato, immediate availability and working-couple targeting; duration and doctoral-income acceptance need confirmation. Above ceiling, retained as comparison. <b>Required start 17 January 2027; no owner confirmation.</b> Confirm two adults, registered non-student lease ≥12 months, residenza for both, owner cooperation with idoneità, measured living/bedroom areas, ceilings ≥2.70 m, openable windows ≥1/8 and WC/bidet/basin/shower plus bathroom ventilation. Advertised gross m² do not certify compliance. No landlord contacted.</p>
+        <p class="note">Furnished two-bedroom flat facing shared garden, with lift and storage. Canone concordato aimed at working couples; stipend acceptance and term unconfirmed. €850 includes heating, with remaining bills extra.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> Published gross size/layout only. Approved measured plan, bedroom/living areas, height/window and bathroom fixtures require verification; full gallery not reviewed.</p>
       </div>
       <div class="meta">
@@ -1280,7 +1293,7 @@ footer{
         <p class="addr">Via Fabio Severo — PANORAMICO</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>75 m²</span><span>2 rooms</span><span>6th floor · lift</span><span>Balconies</span><span>€670 + unknown charges</span></p>
-        <p class="note"><b>30 Nov: still in Risorse inventory and detail readable. Photo observations below date to 26 Nov; no new gallery review or landlord confirmation.</b> Contatti Immobiliari ref. FABIO SEVERO PANORAMICO; sixth floor with lift, balconies, central heat. All 14 photos reviewed; <b>no let watermark seen</b>. The source is still advertising it, but dates it to August. No charges or lease terms published: a €670 rent with central heating is not evidence of a €700 household total. Call the named agency to confirm stock and full monthly costs. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Sixth floor with lift, balconies and central heating. Agency page dates to August; charges and lease unpublished. No let watermark in the 26 Nov gallery review, but current availability needs direct agency confirmation.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> 75 m², separate bedroom and kitchen; photographed bathroom has bidet, bath and a window. Height and habitable room areas still need measurement.</p>
       </div>
       <div class="meta">
@@ -1300,7 +1313,7 @@ footer{
         <p class="addr">Via Rossetti — FIERA</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>50 m²</span><span>2 rooms</span><span>3rd floor · no lift</span><span>Balcony</span><span>€680 + unknown charges</span></p>
-        <p class="note"><b>30 Nov: still in Risorse inventory and detail readable. Photo observations below date to 26 Nov; no new gallery review or landlord confirmation.</b> Contatti Immobiliari ref. ROSSETTI FIERA; third floor without lift, autonomous heat. Eleven-photo gallery reviewed, no AFFITTATO watermark seen; separate double bedroom, balcony, kitchen and bathroom. No charges, lease type or residenza terms published. Page dates to May: confirm actual availability directly. At €680 before unknown charges/bills it is not a demonstrated budget fit. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Separate bedroom, balcony and kitchen; third floor without lift, autonomous heat. Agency page dates to May; charges unknown. No let watermark in the 26 Nov gallery review. Confirm current stock directly.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> 50 m² with separate bedroom and living/kitchen is plausible on size, not certified. Full gallery does not establish all required bathroom fittings.</p>
       </div>
       <div class="meta">
@@ -1320,7 +1333,7 @@ footer{
         <p class="addr">Via Ponzanino — civic withheld</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>45 m²</span><span>Separate bedroom</span><span>3rd floor · no lift</span><span>Transitorio / foresteria</span><span>€700 + utilities</span></p>
-        <p class="note"><b>1 Dec 2026: live Immobiliare detail rechecked; same agency reference/layout, linked here rather than counted as a new flat. Advertised cost and transitorio/foresteria restrictions remain unchanged. No owner confirmation.</b> <b>30 Nov 2026: present in Subito inventory; this checks online advertising, not owner availability. </b>SpazioCasa ref.25180; third floor without lift, autonomous heating, furnished. <b>Transitorio/foresteria only</b>, term and residenza not stated. €700 before utilities means likely budget pressure; request actual annual heating/electric costs and a lease suitable for the permit chain. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Furnished, third floor without lift, autonomous heating. Transitorio/foresteria only; duration unpublished. €700 subtotal leaves no room for bills under the stretch ceiling.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> 45 m² gross; description says kitchen, living room and bedroom despite portal two-room count. Measure usable areas and double bedroom.</p>
       </div>
       <div class="meta">
@@ -1338,7 +1351,7 @@ footer{
         <p class="addr">Via dell’Industria 63</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>40 m²</span><span>Studio — not a separate bedroom</span><span>5th floor · no lift</span><span>Minimum 1 year</span><span>€705 rent + charges · other bills extra</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> <b>30 Nov 2026: present in Subito inventory; this checks online advertising, not owner availability. </b>Agency ad explicitly allows one person or a couple and a minimum one-year term. <b>Fifth floor without lift</b>, autonomous heating, energy G. Casa omitted charges; Immobiliare now publishes €35, so subtotal is €705 before other bills.  Corrected the misleading two-room feature field to a studio based on the actual layout description. All 14 property photographs reviewed (the remaining captured images are agency logos). A single living/sleeping/kitchen environment is visible, confirming studio classification; bathroom has a shower. Bidet and mechanical extraction still require confirmation. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. Immobiliare detail publishes €35 condominium charges: subtotal €705 before other utilities, over the €700 ceiling. Couples explicitly welcome; minimum lease one year. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Couples welcome; minimum one year. Photos confirm a single living/sleeping/kitchen space, not a separate bedroom. Fifth floor without lift, autonomous heat, energy G. €705 before bills; bidet and extraction unverified.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> The text describes a single-room studio despite the two-room feature field. 40 m² commercial only just exceeds the 38 m² two-person studio rule; certified usable area must be checked.</p>
       </div>
       <div class="meta">
@@ -1357,7 +1370,7 @@ footer{
         <p class="addr">Via San Francesco d’Assisi 11</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>40 m² advertised</span><span>1 room</span><span>2°, con ascensore</span><span>€735 rent + published charges</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> 40 m² renovated furnished studio, second floor with lift. €700 + €35 = €735 before extra utilities. Induction hob and oven; washing machine is tenant’s expense. Long-term contract advertised, immediately free, but landlord explicitly requires permanent employment and documented income. Ask whether PhD stipend plus guarantor can qualify. Two-person occupancy and January start unconfirmed. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Furnished renovated studio with lift, induction and oven. Washing machine at tenant’s expense. Long-term offer requires permanent employment and documented income: ask about stipend/guarantor acceptance. €735 before bills; two occupants unconfirmed.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> 40 m² gross studio has very little margin above the 38 m² two-person minimum; require an actual measured compliant area.</p>
       </div>
       <div class="meta">
@@ -1376,7 +1389,7 @@ footer{
         <p class="addr">Vicolo del Castagneto 11</p>
         <p class="zone">30 Nov Chrome follow-up · address as published</p>
         <p class="specs"><span>65 m² advertised</span><span>2 rooms</span><span>Lift</span><span>€740 subtotal; remaining bills extra</span></p>
-        <p class="note"><b>1 Dec Facebook: a 30 Nov post independently advertises the same civic/layout and private transitorio/student/researcher wording; deduplicated with this card. A further visible-tab scan of affittitrieste reached 16 top-level posts dated 23 Nov–1 Dec and found a second matching 30 Nov post with €615 in its listing tile. This confirms advertised rent, not the older €125 charges or owner availability. A later visible-tab retry sampled all seven remaining groups (153 post captures, not cross-group-unique posts); this Castagneto advert was seen again without new charges or availability evidence.</b> <b>Private advert, current detail 30 Nov: €615 + €125 condominium = €740 before remaining bills.</b> Central heating advertised but what the advance covers/annual reconciliation needs confirmation. First floor/lift, furnished, balcony, windowed bathroom, eat-in kitchen, single bedroom and double bedroom; no dedicated living room named. Advert says maximum two people. Transitorio/student/researcher options do not establish ≥12 months or a residence-compatible non-student contract. Near university, but over stretch ceiling before remaining bills. No full-gallery review or owner contact. <b>Required start 17 January 2027; no owner confirmation.</b> Confirm two adults, registered non-student lease ≥12 months, residenza for both, owner cooperation with idoneità, measured living/bedroom areas, ceilings ≥2.70 m, openable windows ≥1/8 and WC/bidet/basin/shower plus bathroom ventilation. Advertised gross m² do not certify compliance. No landlord contacted.</p>
+        <p class="note">Private offer near university; Facebook corroborates €615 rent, not older €125 charges. Provisional €740 before remaining bills. Two bedrooms, eat-in kitchen and balcony; no dedicated living room named. Maximum two; transitorio/student wording leaves duration unresolved. Full gallery unreviewed.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> Published gross size/layout only. Approved measured plan, bedroom/living areas, height/window and bathroom fixtures require verification; full gallery not reviewed.</p>
       </div>
       <div class="meta">
@@ -1394,7 +1407,7 @@ footer{
         <p class="addr">Largo Roiano 5/3 (description also 3/5)</p>
         <p class="zone">30 Nov Chrome follow-up · address as published</p>
         <p class="specs"><span>49 m² advertised</span><span>2 rooms</span><span>Lift</span><span>€740 subtotal; remaining bills extra</span></p>
-        <p class="note"><b>€650 + €40 condominium + €50 monthly heating advance = €740 before remaining bills.</b> Description says monthly heating advance; structured field confusingly labels €50/year, so do not use the smaller annual interpretation. Furnished ~50 m² (field 49), first floor/lift, living/kitchen, double bedroom, balcony, dishwasher/washer. Explicit couple eligibility. Under-36 municipal agevolato eligibility, permanent-income proof or guarantor, two-month deposit and two-month agency fee require checking. Not a budget priority. <b>Required start 17 January 2027; no owner confirmation.</b> Confirm two adults, registered non-student lease ≥12 months, residenza for both, owner cooperation with idoneità, measured living/bedroom areas, ceilings ≥2.70 m, openable windows ≥1/8 and WC/bidet/basin/shower plus bathroom ventilation. Advertised gross m² do not certify compliance. No landlord contacted.</p>
+        <p class="note">Couples welcome; furnished bedroom plus living/kitchen, balcony and lift. €740 includes a monthly €50 heating advance, not annual despite conflicting field. Under-36 eligibility, income/guarantor and two-month deposit/agency fee need checking.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> Published gross size/layout only. Approved measured plan, bedroom/living areas, height/window and bathroom fixtures require verification; full gallery not reviewed.</p>
       </div>
       <div class="meta">
@@ -1412,7 +1425,7 @@ footer{
         <p class="addr">Via di Romagna 12</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>49 m² advertised</span><span>2 rooms</span><span>Piano terra</span><span>€510 rent + published charges</span></p>
-        <p class="note">49 m² ground-floor mini-apartment, furnished, living room/kitchenette, separate double bedroom and bathroom. €490 + €20 = €510 before utilities. Maximum twelve-month transitorio; marketed for temporary workers, students and research stays. No published residenza or January confirmation. Very low price warrants agent verification, not a finding of actual availability. Full gallery shows only small high-set windows and internal glass blocks, not ordinary full-size daylight openings; establish legal residential classification, ceiling height and openable window ratios before pursuing. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Ground-floor bedroom plus living/kitchen, maximum twelve-month transitorio. Only high-set windows and glass blocks visible: establish residential use, daylight and ventilation compliance. Very low price needs agency verification.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Small high-set windows and glass-block internal light in the ground-floor gallery create a material daylight/ventilation risk; advertised 49 m² does not establish habitable status.</p>
       </div>
       <div class="meta">
@@ -1430,7 +1443,7 @@ footer{
         <p class="addr">Via del Lavatoio 4</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>40 m² advertised</span><span>1 room</span><span>4° piano, con ascensore</span><span>€570 rent + published charges</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> 40 m² fourth-floor SOFFITTA with two dormers, one space divided by a partition and services. Description calls it a multipurpose attic rather than clearly a lawful dwelling. Description says €60 accessories incl. water; structured field says €70. Use conservative €500 + €70 = €570, pending written reconciliation. Require residential cadastral/use classification and agibilità before considering it housing; do not rely on bilocale category. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Advert describes a multipurpose attic, not clearly a lawful dwelling. Two dormers and partitioned space. Charges conflict (€60/€70); retain €570 subtotal. Require residential classification and agibilità before considering.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Attic/soffitta, unclear lawful residential use and height; no evidence of 38 m² net compliant one-room space.</p>
       </div>
       <div class="meta">
@@ -1448,7 +1461,7 @@ footer{
         <p class="addr">Via Filippo Corridoni 5</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>64 m² advertised</span><span>2 rooms</span><span>5°</span><span>€580 rent + published charges</span></p>
-        <p class="note">64 m² cadastral attic, fifth floor without lift, available from 21 December 2026. €530 + €50 (condominium, water, Wi-Fi, TARI) = €580; electricity and gas extra. Description explicitly reports ceilings down to 1.79 m in the living area. Tiny two-burner kitchen with microwave but NO oven; shower/lavabo and WC are separate, bidet not established. Only 1–18-month transitorio, not 3+2/4+4. Agency fee 15% + VAT of rent over the ENTIRE contract, minimum €400 + VAT; for 18 months €1,745.82 including 22% VAT. Do not mistake this for one month’s commission. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Attic ceilings drop to 1.79 m; no full oven, bidet unverified. Transitorio 1–18 months. €580 includes water, Wi-Fi and TARI; gas/electricity extra. Agency fee is 15% + VAT of the whole term (€1,745.82 for 18 months).</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Explicit 1.79 m sloping sections: a measured lawful habitable-area/height assessment is essential; 64 m² cadastral does not establish suitability.</p>
       </div>
       <div class="meta">
@@ -1466,7 +1479,7 @@ footer{
         <p class="addr">Scala Santa 42</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>46 m²</span><span>2 rooms</span><span>2nd floor · no lift</span><span>Parking</span><span>€650 + utilities</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> <b>30 Nov 2026: present in Casa.it inventory; this checks online advertising, not owner availability. </b>Current on Casa.it and Idealista: <b>12-month transitorio</b>, second floor without lift, parking included, separate double bedroom, fitted kitchen and oven. Bathroom photos show a bidet and window. €650 before utilities. Confirm the ceiling measurements, possibility of a longer registered lease and residenza before spending money on this attractive but roof-level flat. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. Immobiliare ref.SCALASANTA42_ confirms the same furnished 12-month attic offer, but reports 50 m² versus Casa’s 46 m²; do not confuse it with a different garden/unfurnished offer at the same civic. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Twelve-month attic offer with parking, separate bedroom, oven and windowed bathroom with bidet. Published area conflicts: 46/50 m². Verify roof heights. Distinct from another garden/unfurnished offer at the same civic.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Sloping beamed ceilings visible throughout the full 16-photo gallery: require an actual height/usable-area assessment. 46 m² commercial is not a certified habitable area.</p>
       </div>
       <div class="meta">
@@ -1484,7 +1497,7 @@ footer{
         <p class="addr">Via Giacomo Ciamician 6</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>49 m² gross / 37 m² usable</span><span>Mezzanine sleeping</span><span>Ground floor</span><span>Transitorio only</span><span>€650 + utilities</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> <b>30 Nov Casa inventory lowers rent from €600 to €580. €70 charges are carried from the 26 Nov detail, NOT freshly confirmed: provisional subtotal €650 + bills. Mezzanine/height risk unchanged.</b> <b>30 Nov 2026: present in Casa.it inventory; this checks online advertising, not owner availability. </b>Transitorio only. The <b>bed is on a mezzanine</b>, not a conventional separate full-height bedroom; photos also show a sofa bed. Kitchen has an oven; bathroom has WC, bidet, basin, shower and window. Previous subtotal was €670 before bills. Ask whether two occupants can legally use the ground-floor space and whether the Comune can certify the layout. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Mezzanine bed, not a normal full-height bedroom. Oven and complete windowed bathroom visible. Transitorio only; ask whether the ground-floor layout can qualify for two. Provisional €650 subtotal uses older, unconfirmed €70 charges.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> 49 m² cadastral / 37 m² usable on Idealista; sleeping platform visibly low in the full 12-photo gallery. Require approved layout and height assessment, not a portal bilocale label.</p>
       </div>
       <div class="meta">
@@ -1503,7 +1516,7 @@ footer{
         <p class="addr">Baiamonti / Via dell’Istria — civic withheld</p>
         <p class="zone">Trieste · 30 November research</p>
         <p class="specs"><span>35 m² advertised</span><span>2 rooms</span><span>€650 rent + charges; bills extra</span></p>
-        <p class="note"><b>One deduplicated agency advert, Immobiliare Paola, on Subito and Casa inventory 30 Nov.</b> €600 + €50 condominium, plus electricity/water and TARI. Subito publishes <b>35 m²</b>, Casa <b>40 m²</b>; preserve this conflict rather than choose the larger number. Kitchen with induction, double bedroom, washing machine and heat-pump AC advertised. Described as <b>suited to a single person</b>; couple acceptance is not established. No separate living room demonstrated, complete gallery not reviewed. €650 before bills is already above target. Not a priority. <b>Required lease start: 17 January 2027; not owner-confirmed.</b> Confirm two adults, at least 12 months, a registered non-student lease, residenza for both and owner cooperation with idoneità. Obtain a measured plan: habitable areas, double bedroom and separate living space, ceilings ≥2.70 m, openable windows ≥1/8; WC, bidet, basin, bath/shower and ventilation. Gross advertised area is not certification. Check fibre and the actual UNITS commute. No owner contacted; no deposit before identity and availability verification.</p>
+        <p class="note">Area conflict: Subito 35 m², Casa 40 m². Described for one person; couple acceptance and separate living space unproven. Induction, washer and heat-pump AC advertised. €650 before bills; full gallery unreviewed.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Subito says 35 m², Casa 40 m²; kitchen + bedroom only and single-occupant targeting. Not automatically excluded as a sub-38 studio because separate kitchen is advertised; measured room areas/layout are essential.</p>
       </div>
       <div class="meta">
@@ -1521,7 +1534,7 @@ footer{
         <p class="addr">Via Tiepolo — civic withheld</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>55 m² advertised</span><span>2 rooms</span><span>Seminterrato</span><span>€660 rent + published charges</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> 55 m² advertised as SEMINTERRATO, newly renovated, kitchen plus two rooms and bathroom. €500 + €160 in description = €660 before extra bills. Structured costs show €30/month condominium plus €1,560/year heating (=€130/month), consistent with that €160 combined figure; do not add heating twice. Legal residential classification, daylight, floor height, dampness, kitchen exhaust and all bathroom fixtures need evidence. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Semi-basement with kitchen and two rooms. €160 combined charges include €130 heating—do not add it twice. Residential use, daylight, dampness, ceiling height and bathroom fittings need evidence.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Semi-basement classification and actual daylight/height are unresolved; nominal 55 m² is not sufficient proof.</p>
       </div>
       <div class="meta">
@@ -1539,7 +1552,7 @@ footer{
         <p class="addr">Viale XX Settembre — SpazioCasa ref.25175</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>68 m²</span><span>Mansard</span><span>5th floor · lift</span><span>€700 + utilities</span><span>Exact address essential</span></p>
-        <p class="note"><b>1 Dec 2026: live Immobiliare detail rechecked; same agency reference/layout, linked here rather than counted as a new flat. Advertised cost and transitorio/foresteria restrictions remain unchanged. No owner confirmation.</b> <b>30 Nov 2026: present in Subito inventory; this checks online advertising, not owner availability. </b>Fifth floor with lift, separate kitchen, living room and bedroom. Transitorio, foresteria and/or student terms. €700 before utilities. This advertiser is <b>SpazioCasa, not TAG SRL</b>; do not assert it is the known Nordio 11 cluster, but obtain the exact civic number and exclude it immediately if that landlord/no-residenza restriction emerges. Student lease would need replacing. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Separate bedroom, living room and kitchen; fifth floor with lift. Transitorio/foresteria/student terms. SpazioCasa, not established as TAG: verify civic and landlord against the known no-residenza cluster. €700 before bills.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Mansard roof explicitly advertised; usable headroom needs measuring before idoneità can be assessed.</p>
       </div>
       <div class="meta">
@@ -1557,7 +1570,7 @@ footer{
         <p class="addr">Largo della Barriera Vecchia 12</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>76 m² advertised</span><span>2 rooms</span><span>5° piano</span><span>€700 rent + published charges</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> 76 m² mansard, advertised fourth floor without lift while structured field says fifth; verify. €675 + €25 = €700 before utilities. Living area/kitchenette, bedroom with a raised mezzanine bed, walk-in wardrobe, bath/shower and storage. Roof slopes and sleeping platform need actual heights and lawful floor-area assessment; lease and residenza silent. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Mansard with raised mezzanine bed, kitchenette and walk-in wardrobe. Roof slopes and sleeping-platform heights need measurement. Floor fields conflict (fourth/fifth, no lift). €700 before bills; lease terms unpublished.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Large advertised mansard area does not establish usable headroom, especially at the raised bed.</p>
       </div>
       <div class="meta">
@@ -1575,7 +1588,7 @@ footer{
         <p class="addr">Via Pescheria — civic withheld</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>49 m²</span><span>2 rooms</span><span>4th floor · no lift</span><span>Autonomous heat</span><span>€720 + utilities</span></p>
-        <p class="note"><b>Chrome retry 30 Nov: present in current Immobiliare/Idealista budget inventory; owner availability and older detail terms are not thereby confirmed.</b> <b>30 Nov 2026: present in Casa.it inventory; this checks online advertising, not owner availability. </b>Separate bedroom and living/kitchen. Fourth floor without lift. €720 rent + charges, lease duration/residenza unpublished.  All 18 photos reviewed: sloping beamed ceilings visible, including over the bedroom. Bathroom partly obscured in photographs. The specific roof-height evidence moves this from a size-only pass to idoneità risk. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Separate bedroom and living/kitchen; fourth floor without lift. Sloping ceilings over the bedroom create a certification risk. Bathroom partly obscured. €720 before bills; lease duration unpublished.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Full 18-photo gallery shows sloping beamed ceilings and a roof-level bedroom. Require measured headroom and certifiable habitable area; 49 m² gross and a separate bedroom are not sufficient proof.</p>
       </div>
       <div class="meta">
@@ -1594,7 +1607,7 @@ footer{
         <p class="addr">Adjacent Piazza Puecher — private</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>50 m²</span><span>2 rooms · mansard</span><span>1st floor · no lift</span><span>Min. 12 months · residenza yes</span><span>€800 incl. listed bills</span></p>
-        <p class="note"><b>30 Nov 2026: present in Subito inventory; this checks online advertising, not owner availability. </b><b>Price conflict corrected:</b> portal field says €700, but the owner’s description explicitly says <b>€800 including condominium, electricity, water and heating</b>. Minimum twelve months; residenza explicitly allowed. First floor without lift, double bedroom, AC. Treat €800 as the advertised total until the owner resolves the discrepancy; it is over budget, not a €700 bargain. New gallery not yet reviewed. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Owner’s description says €800 including condominium, electricity, water and heat, despite €700 portal field. Minimum twelve months and residenza explicit. Over budget; new gallery not reviewed.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Mansard explicitly advertised: headroom and usable space need checking. Not established to be the same unit as the older Puecher 8 ad.</p>
       </div>
       <div class="meta">
@@ -1613,7 +1626,7 @@ footer{
         <p class="addr">Via Antonio Baiamonti 89</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>30 m² advertised</span><span>2 rooms</span><span>Piano terra</span><span>€800 rent + published charges</span></p>
-        <p class="note">30 m² ground-floor garden apartment advertised inconsistently as monolocale/bilocale, with a claimed separate double bedroom. €700 rent + €100 expenses for TWO people = €800, not the €750 single-person headline. Description says heat, electricity, water, Wi-Fi and TARI included in those expenses; ask limits. Four-to-twelve-month term. December availability does not confirm January start. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Ground-floor garden apartment; layout inconsistently labelled studio/two-room. Two-person price is €800 including advertised bills, not the €750 single-person headline. Four-to-twelve-month term; confirm caps and usable layout.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> 30 m² gross: if one-room, fails the 38 m² two-person rule; if genuinely multi-room, 28 m² net habitable area is doubtful and must be established.</p>
       </div>
       <div class="meta">
@@ -1632,7 +1645,7 @@ footer{
         <p class="addr">Via San Marco 2</p>
         <p class="zone">Trieste · Immobiliare detail checked 26 Nov 2026</p>
         <p class="specs"><span>45 m² advertised</span><span>1 room</span><span>1°</span><span>€835 rent + published charges</span></p>
-        <p class="note">45 m² furnished holiday operator’s winter let. Full gallery shows a spiral stair to a low mezzanine sleeping platform over the main room, not a normal separate full-height bedroom. Advert claims balcony/laundry. Description explicitly gives €700 + €135 = €835 for two including advertised bills, with consumption caps and excess charged separately. Structured expenses field says €130, but the explicit €835 description governs. Only 1–12-month transitorio; ask if registered residenza-compatible occupancy and a January start are permitted. Not a €700 budget option. Full published gallery captured and contact-sheet reviewed; visible fittings are not measured compliance. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b> Ask for a registered non-student lease, residenza for both and idoneità cooperation. Measure net habitable areas (multi-room ≥14 m²/person; one-room ≥38 m² for two), bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; verify WC, bidet, bath/shower, basin and bathroom ventilation. Photographs do not establish certification.</p>
+        <p class="note">Winter let with low mezzanine sleeping platform reached by spiral stair. Explicit two-person package €835, with consumption caps and excess charges. Transitorio 1–12 months; no conventional full-height bedroom established.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Low mezzanine bed and stair dominate the gallery; require lawful classification, full-height habitable area and room/height measurements. The two-room portal category is not proof of a compliant separate bedroom.</p>
       </div>
       <div class="meta">
@@ -1651,7 +1664,7 @@ footer{
         <p class="addr">Facing Giardino Pubblico — 65 m², street withheld</p>
         <p class="zone">Older Facebook research queue · availability unknown</p>
         <p class="specs"><span>25 Jan 2026</span><span>Unverified older offer</span><span>65 m² advertised</span><span>Gallery review pending</span></p>
-        <p class="note"><b>OLDER FACEBOOK LEAD — not a verified available home. Full gallery NOT reviewed.</b> Post text captured 27 November 2026; no owner contacted. Very old post: current availability especially uncertain. Explicit long-term letting, references required, approximately 65 m² with kitchen/living, double bedroom with study area, bathroom with shower, fourth floor with lift. Oven, microwave, AC and washing machine advertised; no agency fee. Price unpublished. Also offers subletting: request a direct registered owner lease, or verify written owner consent and legal suitability rather than assuming an unregistered sublet. Full gallery not reviewed. <b>Required lease start: 17 January 2027; unconfirmed.</b> Confirm two adults, at least 12 months, full recurring costs, registered non-student lease and residenza for both. Request a measured plan and owner cooperation for idoneità: habitable/bedroom areas, ceilings, openable windows, WC, bidet, basin, bath/shower and ventilation. No compliance inferred from silence.</p>
+        <p class="note">Very old Facebook lead; full gallery unreviewed. Long-term furnished bedroom plus living/kitchen; lift, AC and washer. Price unpublished. Subletting also offered: require a direct owner lease or verified written consent.</p>
         <p class="idon idon-clears"><b>Idoneità:</b> 65 m² with separate bedroom is a plausible size only; old post, no measured plan or complete gallery review.</p>
       </div>
       <div class="meta">
@@ -1669,7 +1682,7 @@ footer{
         <p class="addr">Via Amerigo Vespucci — index-only pointer</p>
         <p class="zone">Trieste · 30 November research</p>
         <p class="specs"><span>40 m² advertised</span><span>2 rooms</span><span>€520 rent + charges; bills extra</span></p>
-        <p class="note"><b>Chrome check 30 Nov: absent from the full returned Immobiliare ≤€700 inventory; saved indexed advert URL now displays “not present or no longer available”. No current source advert established; not proof of being let or absence of a repost.</b> <b>UNVERIFIED SEARCH-INDEX POINTER, NOT CONFIRMED CURRENT STOCK.</b> Search index describes €500 + €20, furnished 40 m², two terraces, cellar and 3+2, available December. Casa ID 55223480 is absent from the fresh inventory; its detail and Immobiliare are blocked. These indexed terms are <b>not directly revalidated</b>. No full gallery review. Low price/long lease warrants source or agency confirmation before promotion. Kept in the demoted queue rather than celebrated as a live bargain. <b>Required lease start: 17 January 2027; not owner-confirmed.</b> Confirm two adults, at least 12 months, a registered non-student lease, residenza for both and owner cooperation with idoneità. Obtain a measured plan: habitable areas, double bedroom and separate living space, ceilings ≥2.70 m, openable windows ≥1/8; WC, bidet, basin, bath/shower and ventilation. Gross advertised area is not certification. Check fibre and the actual UNITS commute. No owner contacted; no deposit before identity and availability verification.</p>
+        <p class="note">Unverified index-only lead: old claims of €520 subtotal, 3+2 and terraces are not current source facts. Saved Immobiliare page says unavailable; no current advert/gallery established. Confirm with agency; not proof it is let.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> Indexed gross area only; live-source verification and full gallery review missing. Do not infer suitable net room areas or bathroom compliance.</p>
       </div>
       <div class="meta">
@@ -1687,7 +1700,7 @@ footer{
         <p class="addr">Via dell’Industria 18</p>
         <p class="zone">Trieste · 30 November research</p>
         <p class="specs"><span>40 m² advertised</span><span>4th floor · no lift</span><span>€450 + €100 = €550 before bills</span><span>Lease ends July 2027 — fails ≥12 months</span></p>
-        <p class="note"><b>EXCLUDED ON PUBLISHED DURATION: transitorio only until July 2027.</b> Fresh 30 Nov Immobiliare detail (RE/MAX ref.33641024-88) says €450 rent + €100 charges = €550 before autonomous heating/other bills, despite portal headline €550 rent. This cannot supply the required ≥12 months from 17 January. Explicit couple targeting does not override the end date. Fourth floor, no lift, 40 m²; complete gallery unreviewed. Distinct from the private third-floor Industria lead. Reconsider only if the landlord explicitly offers a different qualifying lease. <b>Required start 17 January 2027; no owner confirmation.</b> Confirm two adults, registered non-student lease ≥12 months, residenza for both, owner cooperation with idoneità, measured living/bedroom areas, ceilings ≥2.70 m, openable windows ≥1/8 and WC/bidet/basin/shower plus bathroom ventilation. Advertised gross m² do not certify compliance. No landlord contacted.</p>
+        <p class="note">Excluded: advertised term ends July 2027, too soon for twelve months from January. Description totals €550 before bills despite a conflicting headline. Couple targeting does not override duration. Distinct from the private third-floor Industria lead.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> 40 m² gross only. Need measured bedroom/living areas, approved layout, heights and full bathroom evidence; complete gallery not reviewed.</p>
       </div>
       <div class="meta">
@@ -1705,7 +1718,7 @@ footer{
         <p class="addr">Near the centre — street withheld</p>
         <p class="zone">Trieste · address as advertised</p>
         <p class="specs"><span>40 m²</span><span>2 rooms</span><span>4th floor · lift</span><span>Independent heating</span><span>€570 + utilities</span></p>
-        <p class="note"><b>HISTORICAL — 30 Nov: original Subito URL returned HTTP 410 and this advert is absent from the six-page inventory. Removed from priority enquiries; not evidence the flat is let, nor proof of no repost.</b> Private ad explicitly offers a <b>3+2</b>, immediate entry and a bedroom separate from the living/kitchen. Full six-photo gallery checked: oven, double bed, bathroom window and bidet visible. €570 is rent + condominium only, not the household total. The low price and withheld address require an identity, exact-address and live-availability check before ranking it as a real bargain. <b>Online check 26 Nov 2026; availability not confirmed by owner.</b> Ask for registered non-student lease, residenza for both and idoneità cooperation. Measure habitable areas, double bedroom ≥14 m², ceilings ≥2.70 m and openable windows ≥1/8 floor area; confirm bidet and bathroom ventilation. Utilities are extra unless explicitly included. <b>Required move-in / lease start: 17 January 2027; not owner-confirmed.</b></p>
+        <p class="note">Historical: original Subito link returned 410 and was absent from the 30 Nov inventory; no claim it is let. Earlier advert offered 3+2, separate bedroom and €570 before bills. Current identity, address and availability need re-verification.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> 40 m² advertised for two rooms: plausible only if measured habitable rooms meet the rules. Photos show a separate bedroom and a bidet, not certification.</p>
       </div>
       <div class="meta">
@@ -1723,7 +1736,7 @@ footer{
         <p class="addr">Via Cesare Cantù 15 — index-only pointer</p>
         <p class="zone">Trieste · 30 November research</p>
         <p class="specs"><span>48 m² advertised</span><span>2 rooms</span><span>€600 rent + charges; bills extra</span></p>
-        <p class="note"><b>Chrome check 30 Nov: absent from the full returned Immobiliare ≤€700 inventory; saved indexed advert URL now displays “not present or no longer available”. No current source advert established; not proof of being let or absence of a repost.</b> <b>UNVERIFIED SEARCH-INDEX POINTER, NOT CONFIRMED CURRENT STOCK.</b> Indexed Opera advert describes €540 + €60, furnished 48 m², balcony/lift and 12–18 month transitorio. The named agency detail request serves the generic agency home page instead of this property; Casa ID 55164054 is absent from the fresh inventory. No current advert/gallery established. Costs and features here are historical indexed claims, not fresh source facts. Keep demoted; ask Opera whether there is an actual available listing. <b>Required lease start: 17 January 2027; not owner-confirmed.</b> Confirm two adults, at least 12 months, a registered non-student lease, residenza for both and owner cooperation with idoneità. Obtain a measured plan: habitable areas, double bedroom and separate living space, ceilings ≥2.70 m, openable windows ≥1/8; WC, bidet, basin, bath/shower and ventilation. Gross advertised area is not certification. Check fibre and the actual UNITS commute. No owner contacted; no deposit before identity and availability verification.</p>
+        <p class="note">Unverified index-only Opera lead: old claims of €600 subtotal, balcony/lift and 12–18-month transitorio. Agency link now serves its homepage; saved Immobiliare page unavailable. No current advert/gallery established.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> Indexed gross area only. No current first-party inventory confirmation or full gallery review; all certification details open.</p>
       </div>
       <div class="meta">
@@ -1741,7 +1754,7 @@ footer{
         <p class="addr">Viale Gabriele D’Annunzio 22 — 2014 PCase pointer</p>
         <p class="zone">1 Dec 2026 · stale source retained for verification only</p>
         <p class="specs"><span>70 m² advertised</span><span>€450 old rent · current total unknown</span><span>Old PCase modification date · not owner-confirmed</span><span>Full gallery not freshly reviewed</span></p>
-        <p class="note">Modified 13 November 2014 — twelve-year-old evidence. Private advert offers two double rooms, eat-in kitchen, raised floor, cellar; wording targets 3–4 people and quotes €130/150 per person with a €450 whole-flat minimum, utilities extra. A misleading “canone concordato 4+4” phrase needs actual contract clarification, not legal endorsement. Structured condominium field says €25 annually; do not assume that is the current monthly/annual charge. Whole-flat minimum for two adults unconfirmed. Price shown as rent only; total unknown. <b>Research pointer only: old PCase advert, not a fresh opportunity.</b> Page still serves on 1 Dec 2026, but no current owner availability or 17 January start established. Do not rank as a below-market find without present first-party/owner confirmation. No registered ≥12-month non-student lease, acceptance of a couple, residenza for both or idoneità cooperation confirmed. Gross area does not measure certification; ceiling ≥2.70 m, approved habitable/bedroom/living areas, openable windows ≥1/8, bidet and bathroom extraction/opening need verification. Full source gallery not freshly reviewed.</p>
+        <p class="note">Historical PCase advert modified November 2014, not fresh availability. Two double rooms; €450 whole-flat minimum for two unconfirmed. Charges unclear, misleading contract wording needs clarification. Full gallery not freshly reviewed.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> Published gross area/layout only; approved plan, habitable areas, ceiling/window/fixture compliance not established.</p>
       </div>
       <div class="meta">
@@ -1759,7 +1772,7 @@ footer{
         <p class="addr">Piazza Cornelia Romana 3 — old PCase pointer</p>
         <p class="zone">1 Dec 2026 · stale source retained for verification only</p>
         <p class="specs"><span>64 m² advertised</span><span>€650 old rent · current total unknown</span><span>Old PCase modification date · not owner-confirmed</span><span>Full gallery not freshly reviewed</span></p>
-        <p class="note">Modified 24 July 2024. Trieste Properties ad says available 1 September, year not refreshed; transitorio only, length unknown. Corridor, eat-in kitchen, living room with mezzanine sleeping area, separate double bedroom, shower bathroom and separate windowed WC. Condominium/bills not published, so total unknown. Mezzanine height/use and bathroom fixtures need review; ordinary bedroom is advertised, not a studio-threshold case. Prior locally cached photos are historical, not a newly reviewed whole gallery. <b>Research pointer only: old PCase advert, not a fresh opportunity.</b> Page still serves on 1 Dec 2026, but no current owner availability or 17 January start established. Do not rank as a below-market find without present first-party/owner confirmation. No registered ≥12-month non-student lease, acceptance of a couple, residenza for both or idoneità cooperation confirmed. Gross area does not measure certification; ceiling ≥2.70 m, approved habitable/bedroom/living areas, openable windows ≥1/8, bidet and bathroom extraction/opening need verification. Full source gallery not freshly reviewed.</p>
+        <p class="note">Historical PCase advert modified July 2024. Separate bedroom plus mezzanine living/sleeping area; transitorio duration and charges unknown. Bathroom/WC arrangement and mezzanine heights need review. Cached photos are historical.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> Published gross area/layout only; approved plan, habitable areas, ceiling/window/fixture compliance not established.</p>
       </div>
       <div class="meta">
@@ -1777,7 +1790,7 @@ footer{
         <p class="addr">Strada Vecchia dell’Istria 120 — old PCase pointer</p>
         <p class="zone">1 Dec 2026 · stale source retained for verification only</p>
         <p class="specs"><span>61 m² advertised</span><span>€500 old rent · current total unknown</span><span>Old PCase modification date · not owner-confirmed</span><span>Full gallery not freshly reviewed</span></p>
-        <p class="note">Modified 13 March 2025. Trieste Properties ad says available 1 April, with no current-year reconfirmation; transitorio, duration unknown. Fourth floor with lift, entrance, living room, kitchen with balcony, windowed bathroom with bath and storage. Structured field claims one bedroom, but prose does not name one: sleeping layout unresolved. Charges/utility amounts unknown, not €500 all-in. <b>Research pointer only: old PCase advert, not a fresh opportunity.</b> Page still serves on 1 Dec 2026, but no current owner availability or 17 January start established. Do not rank as a below-market find without present first-party/owner confirmation. No registered ≥12-month non-student lease, acceptance of a couple, residenza for both or idoneità cooperation confirmed. Gross area does not measure certification; ceiling ≥2.70 m, approved habitable/bedroom/living areas, openable windows ≥1/8, bidet and bathroom extraction/opening need verification. Full source gallery not freshly reviewed.</p>
+        <p class="note">Historical PCase advert modified March 2025. Living room, kitchen/balcony and windowed bath; bedroom appears only in structured field, not prose. Transitorio duration and charges unknown; full gallery not freshly reviewed.</p>
         <p class="idon idon-tight"><b>Idoneità:</b> Published gross area/layout only; approved plan, habitable areas, ceiling/window/fixture compliance not established.</p>
       </div>
       <div class="meta">
@@ -1795,7 +1808,7 @@ footer{
         <p class="addr">San Giacomo — internal courtyard studio</p>
         <p class="zone">Older Facebook research queue · availability unknown</p>
         <p class="specs"><span>28 Sep 2026</span><span>Unverified older offer</span><span>Area unpublished</span><span>Gallery review pending</span></p>
-        <p class="note"><b>OLDER FACEBOOK LEAD — not a verified available home. Full gallery NOT reviewed.</b> Post text captured 27 November 2026; no owner contacted. Furnished combined day/night room and bathroom with shower, second floor with lift. Advertised free from November. €540 + €60 condominium/water = €600 before other utilities. Area is unpublished: a two-person monostanza needs at least 38 m² compliant area under the ordinary rule. <b>Required lease start: 17 January 2027; unconfirmed.</b> Confirm two adults, at least 12 months, full recurring costs, registered non-student lease and residenza for both. Request a measured plan and owner cooperation for idoneità: habitable/bedroom areas, ceilings, openable windows, WC, bidet, basin, bath/shower and ventilation. No compliance inferred from silence.</p>
+        <p class="note">Older Facebook lead; full gallery unreviewed. Combined living/sleeping room, lift. €600 includes condominium/water, other bills extra. Area unpublished: establish at least 38 m² compliant studio area for two.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> No floor area published: two-person size eligibility cannot be established. Technical plan and full gallery review pending.</p>
       </div>
       <div class="meta">
@@ -1813,7 +1826,7 @@ footer{
         <p class="addr">Piazza Cavana — 30 m² studio excluded</p>
         <p class="zone">1 Dec 2026 · live Immobiliare detail</p>
         <p class="specs"><span>30 m² studio · mezzanine sleeping area</span><span>4th/top floor · no lift</span><span>€680 before utilities</span><span>Below two-person studio minimum</span></p>
-        <p class="note"><b>1 Dec fresh SpazioCasa ref.25172 detail: 30 m² monolocale, €620 + €60 = €680 before utilities.</b> Fourth/top floor, open living/kitchen area and mezzanine sleeping zone; transitorio or foresteria. <b>Excluded for this couple:</b> published 30 m² studio is below the ordinary 38 m² two-person monostanza threshold; a mezzanine does not establish a compliant separate bedroom or additional usable area. Full gallery not newly reviewed because the published size already fails the ordinary studio floor. Retained as an excluded comparison, not a budget recommendation. No landlord contacted. Ask 17 January 2027 start, acceptance of two adults, registered ≥12-month non-student lease, both residenze and owner cooperation with idoneità. Published area is not certified habitable area: approved room areas/use, ceiling ≥2.70 m and openable window area ≥1/8 need measurement.</p>
+        <p class="note">Excluded: advertised 30 m² studio is below the ordinary 38 m² two-person minimum. Mezzanine does not establish compliant extra area or a separate bedroom. €680 before bills; transitorio/foresteria. Gallery not freshly reviewed.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Published 30 m² monolocale is below the ordinary 38 m² two-person minimum; mezzanine does not prove a qualifying multi-room layout.</p>
       </div>
       <div class="meta">
@@ -1831,7 +1844,7 @@ footer{
         <p class="addr">Via San Lorenzo in Selva 6 — photo/cost risks</p>
         <p class="zone">1 Dec 2026 · live Immobiliare detail</p>
         <p class="specs"><span>40 m² main / 42.5 commercial advertised</span><span>Ground floor · independent entry · paved courtyard</span><span>€600 + separate €150 field = €750 provisional</span><span>16 photos reviewed · no separate bidet shown</span></p>
-        <p class="note"><b>1 Dec live detail: conflicting price presentation.</b> Marketing says utilities included in the €600 rent, but a separate structured field adds €150/month condominium charges: carry <b>€750 provisionally</b> until the agency states in writing whether that €150 is additional, what bills/caps are covered and the two-person price. Deposit €1,200. Transitorio duration unknown. <b>All 16 photos reviewed:</b> compact open sleeping/kitchen space with double-bed frame and full oven, small table/desk and a paved courtyard, not an established separate bedroom/living room or planted garden. Bathroom photos 9–10 show WC, shower, basin and window, but <b>no separate bidet</b>; a handheld WC spray is visible and is not assumed equivalent for idoneità. Exposed bathroom layout leaves no photographed bidet: require an approved compliant bathroom before considering. Structured main area 40 m² versus commercial 42.5 m²; usable certified area unknown. Photo 5 captioned “Planimetria” is another room photo, not a measured floorplan. The auto photo caption “Interno non residenziale” is not proof of legal nonresidential use; approved use must be checked separately. Do not promote for the apparent €600 headline. No landlord contacted. Ask 17 January 2027 start, acceptance of two adults, registered ≥12-month non-student lease, both residenze and owner cooperation with idoneità. Published area is not certified habitable area: approved room areas/use, ceiling ≥2.70 m and openable window area ≥1/8 need measurement.</p>
+        <p class="note">Conflicting €600 bill-inclusive prose and €150 extra charge field: retain €750 provisionally. Open sleeping/kitchen space and paved courtyard, not separate bedroom/living room. No bidet visible in 16 photos; WC spray is not assumed equivalent. Transitorio term and compliant area unverified.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Bathroom in the full 16-photo gallery has no separate bidet visible; WC spray is not assumed compliant. Compact monostanza near 38 m² usable-area threshold and approved plan/use unverified.</p>
       </div>
       <div class="meta">
@@ -1849,7 +1862,7 @@ footer{
         <p class="addr">Via del Pozzo 16 — short-period offer</p>
         <p class="zone">30 Nov Chrome follow-up · address as published</p>
         <p class="specs"><span>35 m² · 2 rooms</span><span>1st floor · no lift</span><span>€640 incl. condo/TARI + €170 utilities = €810</span><span>Only Jan 7–Mar 25 advertised; ≥12 months unestablished</span></p>
-        <p class="note"><b>1 Dec visible-Facebook check: do NOT conflate this unit with the Facebook Delpozzo16 advert saying NO RESIDENZA.</b> Side-by-side comparison of all seven portal photos and five article-owned Facebook images shows different bedrooms, kitchens and bathrooms. Same landlord not established, so the Facebook ban is not applied here. <b>NOT A VERIFIED ≥12-MONTH OPTION: only 7 January–25 March is advertised.</b> Description says €640 including condominium/TARI, plus €170 utilities subject to meter reconciliation: €810 stated monthly package before any other unspecified charges, not a €600-all-in home. The wording “also monthly” does not establish an alternative ≥12-month contract; require explicit written confirmation before reconsideration. Two-person furnished 35 m², first floor/no lift, kitchen/living + bedroom and windowed shower bath advertised. All seven portal photos now reviewed: separate bedroom and kitchen/living space, with WC, basin, shower and window, but no separate bidet visible in the bathroom photos; require a compliant fixture layout rather than assuming a WC spray equivalent. No automatic sub-38-studio exclusion because separate bedroom is advertised. Duration, all-in cost and measured-room compliance fail or remain unresolved. <b>Required start 17 January 2027; no owner confirmation.</b> Confirm two adults, registered non-student lease ≥12 months, residenza for both, owner cooperation with idoneità, measured living/bedroom areas, ceilings ≥2.70 m, openable windows ≥1/8 and WC/bidet/basin/shower plus bathroom ventilation. Advertised gross m² do not certify compliance. No landlord contacted.</p>
+        <p class="note">Only 7 January–25 March advertised: not a twelve-month option. €810 package subject to utility settlement. Separate bedroom, but no bidet visible in seven photos. Different interiors from the Facebook no-residenza unit; same landlord not established.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> All seven portal photos reviewed: bathroom shows WC/basin/shower/window but no separate bidet visible. Fixture compliance plus approved room areas/heights/windows unresolved; separate bedroom means no automatic studio-size exclusion.</p>
       </div>
       <div class="meta">
@@ -1867,7 +1880,7 @@ footer{
         <p class="addr">“Madonna 9” (translated street unverified) — December–May only</p>
         <p class="zone">1 Dec Facebook visible scan · excluded-duration research record</p>
         <p class="specs"><span>Short-let / duration unsuitable</span><span>No owner availability confirmation</span><span>Feed photos only; not full gallery</span></p>
-        <p class="note"><b>Advertised transitorio December 2026–May 2027, too short, and €750 + €60 condominium = €810 before bills.</b> Captured Facebook translation identifies second floor, two double bedrooms, living/kitchen area, windowed bathroom and pellet-stove heating; energy class F. Original Italian was not separately re-opened: the translated street label “Madonna 9” is unverified and is not an established civic/address. Retain the December–May and cost claims as captured translated wording, not owner-confirmed terms. Five article-owned feed photos reviewed; bedrooms, living area, kitchen/oven and shower bathroom are pictured. No measured area or fixtures certification. Not promoted despite attractive interiors. <b>Not a recommendation.</b> No owner contacted. Full gallery not fetched: explicit duration restriction is sufficient to exclude the advertised offer. Physical idoneità, registered non-student ≥12-month lease, residenza for both and 17 January start are not established. No residenza ban inferred from silence.</p>
+        <p class="note">Excluded: December–May term and €810 before bills. Street label comes from translation, not a verified address. Two bedrooms and pellet heating advertised; five feed photos reviewed, not the full gallery.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Advertised duration does not meet the household’s ≥12-month requirement. Gross area/photos do not prove physical certification.</p>
       </div>
       <div class="meta">
@@ -1884,7 +1897,7 @@ footer{
         <p class="addr">Via Fabio Severo — attic studio, civic withheld</p>
         <p class="zone">Older Facebook research queue · availability unknown</p>
         <p class="specs"><span>22 Sep 2026</span><span>Unverified older offer</span><span>Area unpublished</span><span>Gallery review pending</span></p>
-        <p class="note"><b>OLDER FACEBOOK LEAD — not a verified available home. Full gallery NOT reviewed.</b> Post text captured 27 November 2026; no owner contacted. Third-floor mansard, finishing works advertised ready for October. €500 excludes utilities; condominium charges unpublished. Balcony, AC, washing machine, WiFi and fitted kitchen advertised. Doctoral students explicitly eligible, but two adults and a non-student lease are not confirmed. Attic heights and at least 38 m² compliant studio area are critical. <b>Required lease start: 17 January 2027; unconfirmed.</b> Confirm two adults, at least 12 months, full recurring costs, registered non-student lease and residenza for both. Request a measured plan and owner cooperation for idoneità: habitable/bedroom areas, ceilings, openable windows, WC, bidet, basin, bath/shower and ventilation. No compliance inferred from silence.</p>
+        <p class="note">Older Facebook attic lead; full gallery unreviewed. Balcony, AC, washer and Wi-Fi advertised. Works completion unverified. Charges unknown; establish roof heights, studio area and couple acceptance.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> No floor area published: two-person size eligibility cannot be established. Technical plan and full gallery review pending.</p>
       </div>
       <div class="meta">
@@ -1902,7 +1915,7 @@ footer{
         <p class="addr">Viale XX Settembre — attic, civic withheld</p>
         <p class="zone">Older Facebook research queue · availability unknown</p>
         <p class="specs"><span>4 Sep 2026</span><span>Unverified older offer</span><span>Area unpublished</span><span>Gallery review pending</span></p>
-        <p class="note"><b>OLDER FACEBOOK LEAD — not a verified available home. Full gallery NOT reviewed.</b> Post text captured 27 November 2026; no owner contacted. Furnished two-room attic, fifth floor without lift, washing machine, AC and heat pump. Short contracts preferred, not an explicit absolute limit: ask whether at least 12 months is possible. Price and area unpublished. Obtain exact address and advertiser identity to rule out the fatal Nordio 11 / TAG no-residenza cluster; do not assume this is the same property. <b>Required lease start: 17 January 2027; unconfirmed.</b> Confirm two adults, at least 12 months, full recurring costs, registered non-student lease and residenza for both. Request a measured plan and owner cooperation for idoneità: habitable/bedroom areas, ceilings, openable windows, WC, bidet, basin, bath/shower and ventilation. No compliance inferred from silence.</p>
+        <p class="note">Older Facebook attic lead; full gallery unreviewed. Fifth floor without lift, AC/heat pump. Short contracts preferred; ask about twelve months. Price and area unpublished. Verify landlord/address against the Nordio/TAG cluster.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> No floor area published: two-person size eligibility cannot be established. Technical plan and full gallery review pending.</p>
       </div>
       <div class="meta">
@@ -1920,7 +1933,7 @@ footer{
         <p class="addr">Via Udine / Campo Belvedere — civic withheld</p>
         <p class="zone">Older Facebook research queue · availability unknown</p>
         <p class="specs"><span>31 Jul 2026</span><span>Unverified older offer</span><span>Area unpublished</span><span>Gallery review pending</span></p>
-        <p class="note"><b>OLDER FACEBOOK LEAD — not a verified available home. Full gallery NOT reviewed.</b> Post text captured 27 November 2026; no owner contacted. Renovated and newly furnished flat advertised from November. Area, room count and price unpublished. Advertiser explicitly requires permanent employment: ask whether the PhD stipend plus guarantor is acceptable; no exception has been agreed. Small pets permitted. <b>Required lease start: 17 January 2027; unconfirmed.</b> Confirm two adults, at least 12 months, full recurring costs, registered non-student lease and residenza for both. Request a measured plan and owner cooperation for idoneità: habitable/bedroom areas, ceilings, openable windows, WC, bidet, basin, bath/shower and ventilation. No compliance inferred from silence.</p>
+        <p class="note">Older Facebook lead; full gallery unreviewed. Renovated/furnished, small pets allowed. Permanent employment explicitly required; stipend/guarantor exception unconfirmed. Price, area and room count unpublished.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> No floor area published: two-person size eligibility cannot be established. Technical plan and full gallery review pending.</p>
       </div>
       <div class="meta">
@@ -1938,7 +1951,7 @@ footer{
         <p class="addr">Via Giulia — two-room flat, civic withheld</p>
         <p class="zone">Older Facebook research queue · availability unknown</p>
         <p class="specs"><span>19 Aug 2026</span><span>Unverified older offer</span><span>Area unpublished</span><span>Gallery review pending</span></p>
-        <p class="note"><b>OLDER FACEBOOK LEAD — not a verified available home. Full gallery NOT reviewed.</b> Post text captured 27 November 2026; no owner contacted. Second floor, large double bedroom, eat-in kitchen with balcony, two bathrooms, autonomous heat and references required; explicitly suitable for couples. Transitorio minimum 3, maximum 12 months: only a full 12 months from the required start could meet the minimum. Price/area unpublished. Not a proven duplicate of the existing Via Giulia lead. <b>Required lease start: 17 January 2027; unconfirmed.</b> Confirm two adults, at least 12 months, full recurring costs, registered non-student lease and residenza for both. Request a measured plan and owner cooperation for idoneità: habitable/bedroom areas, ceilings, openable windows, WC, bidet, basin, bath/shower and ventilation. No compliance inferred from silence.</p>
+        <p class="note">Older Facebook lead; full gallery unreviewed. Couples welcome; double bedroom, eat-in kitchen, balcony and two bathrooms. Transitorio 3–12 months: only a full twelve-month term qualifies. Price and area unpublished; not a proven Via Giulia duplicate.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> No floor area published: two-person size eligibility cannot be established. Technical plan and full gallery review pending.</p>
       </div>
       <div class="meta">
@@ -1956,7 +1969,7 @@ footer{
         <p class="addr">Via Fabio Severo 142 — private two-room flat</p>
         <p class="zone">Older Facebook research queue · availability unknown</p>
         <p class="specs"><span>12 / 17 Aug 2026</span><span>Unverified older offer</span><span>Area unpublished</span><span>Gallery review pending</span></p>
-        <p class="note"><b>OLDER FACEBOOK LEAD — not a verified available home. Full gallery NOT reviewed.</b> Post text captured 27 November 2026; no owner contacted. Two matching posts identify civic 142. €600 plus unspecified charges; renovated/furnished, fifth floor with lift, living room, kitchenette, large bedroom with two separate beds/desks, windowed bathroom with bath, storage and 8 m terrace. Metered central heating; energy class G advertised. Student/doctoral tenant targeted, advertised from 15 September. Ask acceptance of a couple, a registered non-student lease compatible with residenza, and full heating/condominium costs. Area is unpublished. Distinct from the seventh-floor short-let/no-residenza offer elsewhere on this street. <b>Required lease start: 17 January 2027; unconfirmed.</b> Confirm two adults, at least 12 months, full recurring costs, registered non-student lease and residenza for both. Request a measured plan and owner cooperation for idoneità: habitable/bedroom areas, ceilings, openable windows, WC, bidet, basin, bath/shower and ventilation. No compliance inferred from silence.</p>
+        <p class="note">Older Facebook lead at civic 142; full gallery unreviewed. Fifth floor with lift, terrace, twin beds/desks and metered central heat. Charges and area unpublished. Student-targeted: couple and non-student lease need agreement. Distinct from the seventh-floor no-residenza offer.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> No floor area published: two-person size eligibility cannot be established. Technical plan and full gallery review pending.</p>
       </div>
       <div class="meta">
@@ -1974,7 +1987,7 @@ footer{
         <p class="addr">XX Settembre area — small two-room flat</p>
         <p class="zone">Older Facebook research queue · availability unknown</p>
         <p class="specs"><span>30 Sep 2026</span><span>Unverified older offer</span><span>Area unpublished</span><span>Gallery review pending</span></p>
-        <p class="note"><b>OLDER FACEBOOK LEAD — not a verified available home. Full gallery NOT reviewed.</b> Post text captured 27 November 2026; no owner contacted. Very short post advertises a small bilocale only. No price, area, civic number or lease terms. Obtain the exact property and advertiser identity first, including a check against the Nordio 11 / TAG no-residenza cluster. This is a text-only research pointer, not a recommendation. <b>Required lease start: 17 January 2027; unconfirmed.</b> Confirm two adults, at least 12 months, full recurring costs, registered non-student lease and residenza for both. Request a measured plan and owner cooperation for idoneità: habitable/bedroom areas, ceilings, openable windows, WC, bidet, basin, bath/shower and ventilation. No compliance inferred from silence.</p>
+        <p class="note">Older text-only Facebook pointer: small two-room flat, no price, area, civic or term. Establish property and advertiser identity, including a Nordio/TAG cluster check, before considering.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> No floor area published: two-person size eligibility cannot be established. Technical plan and full gallery review pending.</p>
       </div>
       <div class="meta">
@@ -1992,7 +2005,7 @@ footer{
         <p class="addr">Two-room tenancy takeover — address withheld</p>
         <p class="zone">Older Facebook research queue · availability unknown</p>
         <p class="specs"><span>10 Apr 2026</span><span>Unverified older offer</span><span>Area unpublished</span><span>Gallery review pending</span></p>
-        <p class="note"><b>OLDER FACEBOOK LEAD — not a verified available home. Full gallery NOT reviewed.</b> Post text captured 27 November 2026; no owner contacted. Old offer for takeover from 1 June at €340 excluding condominium charges and utilities, with formal agency-managed assignment advertised. Far below current market: agency confirmation of identity, actual unit, valid assignment and availability is essential before treating it as real stock. Area, location and couple/residenza eligibility unknown; never send money based on the post. <b>Required lease start: 17 January 2027; unconfirmed.</b> Confirm two adults, at least 12 months, full recurring costs, registered non-student lease and residenza for both. Request a measured plan and owner cooperation for idoneità: habitable/bedroom areas, ceilings, openable windows, WC, bidet, basin, bath/shower and ventilation. No compliance inferred from silence.</p>
+        <p class="note">Old €340 takeover offer, excluding charges/bills. Agency-managed assignment claimed; unit, location and area unclear. Far below market: verify agency, valid assignment and current availability before any payment.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> No floor area published: two-person size eligibility cannot be established. Technical plan and full gallery review pending.</p>
       </div>
       <div class="meta">
@@ -2010,7 +2023,7 @@ footer{
         <p class="addr">Ippodromo — student-targeted two-room flat</p>
         <p class="zone">Older Facebook research queue · availability unknown</p>
         <p class="specs"><span>30 Oct 2026</span><span>Unverified older offer</span><span>Area unpublished</span><span>Gallery review pending</span></p>
-        <p class="note"><b>OLDER FACEBOOK LEAD — not a verified available home. Full gallery NOT reviewed.</b> Post text captured 27 November 2026; no owner contacted. Student-targeted bilocale advertised in the Ippodromo area. No published price, area, exact address or duration. Doctoral tenant is eligible for the audience, but a couple and a non-student registered lease must be agreed. Feed photos are not a complete reviewed gallery. <b>Required lease start: 17 January 2027; unconfirmed.</b> Confirm two adults, at least 12 months, full recurring costs, registered non-student lease and residenza for both. Request a measured plan and owner cooperation for idoneità: habitable/bedroom areas, ceilings, openable windows, WC, bidet, basin, bath/shower and ventilation. No compliance inferred from silence.</p>
+        <p class="note">Older Facebook student-targeted two-room lead near Ippodromo; full gallery unreviewed. Price, area, exact address and duration unpublished. Confirm whole-flat couple occupancy and a non-student lease.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> No floor area published: two-person size eligibility cannot be established. Technical plan and full gallery review pending.</p>
       </div>
       <div class="meta">
@@ -2028,7 +2041,7 @@ footer{
         <p class="addr">Central Trieste — two bedrooms, street withheld</p>
         <p class="zone">Older Facebook research queue · availability unknown</p>
         <p class="specs"><span>7 Sep 2026</span><span>Unverified older offer</span><span>Area unpublished</span><span>Gallery review pending</span></p>
-        <p class="note"><b>OLDER FACEBOOK LEAD — not a verified available home. Full gallery NOT reviewed.</b> Post text captured 27 November 2026; no owner contacted. Whole apartment advertised only to university students: two large single bedrooms (possible third), eat-in kitchen, large windowed bathroom, storage, cellar and autonomous heating. €25 condominium charges, rent unpublished. Verify exclusive whole-flat occupation by a couple, not separate room contracts, plus an appropriate non-student lease. The advertiser surname is not a street address and does not establish any link to Via Nordio. <b>Required lease start: 17 January 2027; unconfirmed.</b> Confirm two adults, at least 12 months, full recurring costs, registered non-student lease and residenza for both. Request a measured plan and owner cooperation for idoneità: habitable/bedroom areas, ceilings, openable windows, WC, bidet, basin, bath/shower and ventilation. No compliance inferred from silence.</p>
+        <p class="note">Older Facebook student-only offer; full gallery unreviewed. Two large single bedrooms, eat-in kitchen, cellar and autonomous heat. Rent unpublished; €25 charges. Confirm exclusive whole-flat letting to a couple, not separate room contracts, and a non-student lease.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> No floor area published: two-person size eligibility cannot be established. Technical plan and full gallery review pending.</p>
       </div>
       <div class="meta">
@@ -2046,7 +2059,7 @@ footer{
         <p class="addr">Ippodromo / Fiera — two-room flat</p>
         <p class="zone">Older Facebook research queue · availability unknown</p>
         <p class="specs"><span>26 Aug 2026</span><span>Unverified older offer</span><span>Area unpublished</span><span>Gallery review pending</span></p>
-        <p class="note"><b>OLDER FACEBOOK LEAD — not a verified available home. Full gallery NOT reviewed.</b> Post text captured 27 November 2026; no owner contacted. Living room/kitchenette, double bedroom, double sofa bed, bathroom, third floor with lift, four sleeping places and easy parking advertised. Wording “per/dal 7 ottobre” is ambiguous. Price, area and lease duration unknown: verify residential at least 12-month use rather than a tourist stay. No 62/65 m² claim appears in this post. <b>Required lease start: 17 January 2027; unconfirmed.</b> Confirm two adults, at least 12 months, full recurring costs, registered non-student lease and residenza for both. Request a measured plan and owner cooperation for idoneità: habitable/bedroom areas, ceilings, openable windows, WC, bidet, basin, bath/shower and ventilation. No compliance inferred from silence.</p>
+        <p class="note">Older Facebook lead; full gallery unreviewed. Bedroom plus living/kitchen, sofa-bed and lift. Price, area and term unknown; clarify October wording and residential rather than tourist use.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> No floor area published: two-person size eligibility cannot be established. Technical plan and full gallery review pending.</p>
       </div>
       <div class="meta">
@@ -2064,7 +2077,7 @@ footer{
         <p class="addr">Via Fabio Severo 76 — old PCase pointer</p>
         <p class="zone">1 Dec 2026 · stale source retained for verification only</p>
         <p class="specs"><span>70 m² advertised</span><span>€520 old rent · current total unknown</span><span>Old PCase modification date · not owner-confirmed</span><span>Full gallery not freshly reviewed</span></p>
-        <p class="note">Modified 18 October 2024. Trieste Properties student-contract advert says available 1 November without current reconfirmation. Eat-in kitchen, two double bedrooms and two balconies; third floor, cellar. Windowless bathroom plus separate windowed WC: mechanical extraction in the bathing room not established. Student-targeted property remains eligible, but the stated student contract conflicts with required Trieste residenza: ask a registered non-student alternative and a couple instead of two students. Charges unknown. Prior locally cached photos are historical, not a newly reviewed whole gallery. <b>Research pointer only: old PCase advert, not a fresh opportunity.</b> Page still serves on 1 Dec 2026, but no current owner availability or 17 January start established. Do not rank as a below-market find without present first-party/owner confirmation. No registered ≥12-month non-student lease, acceptance of a couple, residenza for both or idoneità cooperation confirmed. Gross area does not measure certification; ceiling ≥2.70 m, approved habitable/bedroom/living areas, openable windows ≥1/8, bidet and bathroom extraction/opening need verification. Full source gallery not freshly reviewed.</p>
+        <p class="note">Historical PCase advert modified October 2024. Two double bedrooms, eat-in kitchen and balconies. Student contract needs a non-student alternative; charges unknown. Windowless bathing room: extraction unverified. Cached photos are historical.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Windowless bathroom extraction unresolved; separate windowed WC does not establish bathing-room ventilation.</p>
       </div>
       <div class="meta">
@@ -2082,7 +2095,7 @@ footer{
         <p class="addr">Delpozzo 16 — Facebook short-let, NO RESIDENZA</p>
         <p class="zone">1 Dec visible-feed check · post dated 27 Nov · distinct photo set</p>
         <p class="specs"><span>Whole flat for max. 2 · area not published</span><span>8–28 December advertised · 1–28 nights only</span><span>NO LUNGO PERIODO / NO RESIDENZA</span><span>5 feed photos reviewed · full gallery not fetched</span></p>
-        <p class="note"><b>FATAL EXCLUSION: the 27 Nov Facebook advert explicitly says “NO LUNGO PERIODO / NO RESIDENZA” and offers one to 28 nights, with 8–28 December advertised.</b> This cannot meet the household’s registered ≥12-month housing and residenza requirements. Whole flat for max. two, double bedroom, eat-in kitchen, antibath and shower bathroom, internal aspect, A/C and Wi-Fi; CIN IT032006C2RCMV3ST8. Price and area not published; do not assume cost or compliance. Five correctly article-owned feed photos were downloaded and reviewed, not the whole gallery. <b>Photo comparison prevents a false match:</b> the Facebook bedroom has a large ship mural; kitchen has a patterned backsplash and bathroom differs materially from Immobiliare 135170987 at Via del Pozzo 16. Treat as a separate unit/photo set, not a confirmed crossportal duplicate. Same address alone does not establish same landlord: do not extend this clause to the differently photographed portal flat without ownership evidence. No landlord contacted. No point measuring suitability for this household while the explicit residenza ban remains.</p>
+        <p class="note">Excluded: explicit NO RESIDENZA and one-to-28-night limit. Five feed photos differ from the portal Pozzo 16 flat; same landlord not established, so do not transfer the ban. Price/area unpublished; full gallery unreviewed.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Explicit NO RESIDENZA and no long period make the offer unusable for this household regardless of physical certification. Area, heights, windows and bathroom fixtures not established.</p>
       </div>
       <div class="meta">
@@ -2100,7 +2113,7 @@ footer{
         <p class="addr">Via Giacomo Ciamician — January–March short let</p>
         <p class="zone">1 Dec Facebook visible scan · excluded-duration research record</p>
         <p class="specs"><span>Short-let / duration unsuitable</span><span>No owner availability confirmation</span><span>Feed photos only; not full gallery</span></p>
-        <p class="note"><b>25 Nov advert offers January, February and March for max. two people, not a ≥12-month home.</b> CIN IT032006C2443ZXFMD. Price, area and civic unpublished. Five feed photos reviewed show a double bed and turquoise shower bathroom; do not infer a compliant layout from this partial set. <b>Not merged with existing Ciamician 6:</b> the Facebook civic and landlord identity are unestablished. Short-let wording applies only to this identified CIN offer, not every unit on the street. <b>Not a recommendation.</b> No owner contacted. Full gallery not fetched: explicit duration restriction is sufficient to exclude the advertised offer. Physical idoneità, registered non-student ≥12-month lease, residenza for both and 17 January start are not established. No residenza ban inferred from silence.</p>
+        <p class="note">Excluded: January–March only, maximum two. Price, area and civic unpublished. Five feed photos reviewed; not a proven match to Ciamician 6. Restriction applies to this CIN offer, not the whole street.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Advertised duration does not meet the household’s ≥12-month requirement. Gross area/photos do not prove physical certification.</p>
       </div>
       <div class="meta">
@@ -2117,7 +2130,7 @@ footer{
         <p class="addr">Trieste loft — CIN IT032006C2074UUA25</p>
         <p class="zone">1 Dec Facebook visible scan · excluded-duration research record</p>
         <p class="specs"><span>Short-let / duration unsuitable</span><span>No owner availability confirmation</span><span>Feed photos only; not full gallery</span></p>
-        <p class="note"><b>30 Nov post explicitly advertises affitto breve periodo, from 20 December.</b> Quiet location about ten minutes from centre claimed, but no address, price or area. Five article-owned feed photos reviewed show exposed/sloping roof beams, bed and sofa in one open space, kitchen/oven and skylit shower bathroom. No full gallery or measurements; no compliance conclusion from photos. Identified by CIN, not an invented civic. <b>Not a recommendation.</b> No owner contacted. Full gallery not fetched: explicit duration restriction is sufficient to exclude the advertised offer. Physical idoneità, registered non-student ≥12-month lease, residenza for both and 17 January start are not established. No residenza ban inferred from silence.</p>
+        <p class="note">Excluded: explicitly short-term from 20 December. Address, price and area unpublished. Five feed photos show sloping roof beams and open bed/sofa space; no full gallery or measurements.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Advertised duration does not meet the household’s ≥12-month requirement. Gross area/photos do not prove physical certification.</p>
       </div>
       <div class="meta">
@@ -2134,7 +2147,7 @@ footer{
         <p class="addr">Via San Marco — 39 m², SOLO AFFITTI BREVI</p>
         <p class="zone">1 Dec Facebook visible scan · excluded-duration research record</p>
         <p class="specs"><span>Short-let / duration unsuitable</span><span>No owner availability confirmation</span><span>Feed photos only; not full gallery</span></p>
-        <p class="note"><b>25 Nov advert explicitly says SOLO AFFITTI BREVI / exclusively short-term.</b> Furnished 39 m² with balcony, fourth floor/no lift, A/C, washing machine and kitchen/oven advertised. Price and civic unpublished. Five article-owned feed photos reviewed show bed/kitchen in one main space and a narrow shower bathroom. Advertised 39 m² is NOT an automatic under-38 rejection, but usable area and fixtures remain unverified. <b>Not merged with San Marco 2 or 57:</b> no matching civic, ownership or full-gallery identity established. <b>Not a recommendation.</b> No owner contacted. Full gallery not fetched: explicit duration restriction is sufficient to exclude the advertised offer. Physical idoneità, registered non-student ≥12-month lease, residenza for both and 17 January start are not established. No residenza ban inferred from silence.</p>
+        <p class="note">Excluded: short-term only. Advertised 39 m² is not an automatic studio-size failure; duration rules it out. Five feed photos reviewed, not full gallery. No proven match to San Marco 2 or 57.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Advertised duration does not meet the household’s ≥12-month requirement. Gross area/photos do not prove physical certification.</p>
       </div>
       <div class="meta">
@@ -2151,7 +2164,7 @@ footer{
         <p class="addr">Central nightly apartment — IT032006C2RMSXMCYS</p>
         <p class="zone">1 Dec Facebook visible scan · excluded-duration research record</p>
         <p class="specs"><span>One of five separately published CINs</span><span>Nightly tourist offer · price/area/address unknown</span><span>Photos not assignable to individual units</span></p>
-        <p class="note"><b>26 Nov advert markets five apartments by the night (one night or a little longer), near central Saba parking, not ≥12-month housing.</b> This is the separately listed CIN IT032006C2RMSXMCYS from that five-unit post; the advert supplies no per-unit address, area or price. Retained as an identified excluded pointer, not a verified available flat. Five feed photos from the shared 25-image gallery were reviewed, but cannot be assigned reliably to individual CINs, so none is attached to this card. No invented per-unit features or map pins. <b>Not a recommendation.</b> No owner contacted. Full gallery not fetched: explicit duration restriction is sufficient to exclude the advertised offer. Physical idoneità, registered non-student ≥12-month lease, residenza for both and 17 January start are not established. No residenza ban inferred from silence.</p>
+        <p class="note">Excluded: nightly tourist letting, not a twelve-month home. One of five separately identified CINs in a shared post. Per-unit address, price and area unpublished; shared photos cannot reliably be assigned to this unit.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Advertised duration does not meet the household’s ≥12-month requirement. Gross area/photos do not prove physical certification.</p>
       </div>
       <div class="meta">
@@ -2168,7 +2181,7 @@ footer{
         <p class="addr">Central nightly apartment — IT032006C2VB5F2FBW</p>
         <p class="zone">1 Dec Facebook visible scan · excluded-duration research record</p>
         <p class="specs"><span>One of five separately published CINs</span><span>Nightly tourist offer · price/area/address unknown</span><span>Photos not assignable to individual units</span></p>
-        <p class="note"><b>26 Nov advert markets five apartments by the night (one night or a little longer), near central Saba parking, not ≥12-month housing.</b> This is the separately listed CIN IT032006C2VB5F2FBW from that five-unit post; the advert supplies no per-unit address, area or price. Retained as an identified excluded pointer, not a verified available flat. Five feed photos from the shared 25-image gallery were reviewed, but cannot be assigned reliably to individual CINs, so none is attached to this card. No invented per-unit features or map pins. <b>Not a recommendation.</b> No owner contacted. Full gallery not fetched: explicit duration restriction is sufficient to exclude the advertised offer. Physical idoneità, registered non-student ≥12-month lease, residenza for both and 17 January start are not established. No residenza ban inferred from silence.</p>
+        <p class="note">Excluded: nightly tourist letting, not a twelve-month home. One of five separately identified CINs in a shared post. Per-unit address, price and area unpublished; shared photos cannot reliably be assigned to this unit.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Advertised duration does not meet the household’s ≥12-month requirement. Gross area/photos do not prove physical certification.</p>
       </div>
       <div class="meta">
@@ -2185,7 +2198,7 @@ footer{
         <p class="addr">Central nightly apartment — IT032006C27Z6QLAR3</p>
         <p class="zone">1 Dec Facebook visible scan · excluded-duration research record</p>
         <p class="specs"><span>One of five separately published CINs</span><span>Nightly tourist offer · price/area/address unknown</span><span>Photos not assignable to individual units</span></p>
-        <p class="note"><b>26 Nov advert markets five apartments by the night (one night or a little longer), near central Saba parking, not ≥12-month housing.</b> This is the separately listed CIN IT032006C27Z6QLAR3 from that five-unit post; the advert supplies no per-unit address, area or price. Retained as an identified excluded pointer, not a verified available flat. Five feed photos from the shared 25-image gallery were reviewed, but cannot be assigned reliably to individual CINs, so none is attached to this card. No invented per-unit features or map pins. <b>Not a recommendation.</b> No owner contacted. Full gallery not fetched: explicit duration restriction is sufficient to exclude the advertised offer. Physical idoneità, registered non-student ≥12-month lease, residenza for both and 17 January start are not established. No residenza ban inferred from silence.</p>
+        <p class="note">Excluded: nightly tourist letting, not a twelve-month home. One of five separately identified CINs in a shared post. Per-unit address, price and area unpublished; shared photos cannot reliably be assigned to this unit.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Advertised duration does not meet the household’s ≥12-month requirement. Gross area/photos do not prove physical certification.</p>
       </div>
       <div class="meta">
@@ -2202,7 +2215,7 @@ footer{
         <p class="addr">Central nightly apartment — IT032006C2A6TM2GEF</p>
         <p class="zone">1 Dec Facebook visible scan · excluded-duration research record</p>
         <p class="specs"><span>One of five separately published CINs</span><span>Nightly tourist offer · price/area/address unknown</span><span>Photos not assignable to individual units</span></p>
-        <p class="note"><b>26 Nov advert markets five apartments by the night (one night or a little longer), near central Saba parking, not ≥12-month housing.</b> This is the separately listed CIN IT032006C2A6TM2GEF from that five-unit post; the advert supplies no per-unit address, area or price. Retained as an identified excluded pointer, not a verified available flat. Five feed photos from the shared 25-image gallery were reviewed, but cannot be assigned reliably to individual CINs, so none is attached to this card. No invented per-unit features or map pins. <b>Not a recommendation.</b> No owner contacted. Full gallery not fetched: explicit duration restriction is sufficient to exclude the advertised offer. Physical idoneità, registered non-student ≥12-month lease, residenza for both and 17 January start are not established. No residenza ban inferred from silence.</p>
+        <p class="note">Excluded: nightly tourist letting, not a twelve-month home. One of five separately identified CINs in a shared post. Per-unit address, price and area unpublished; shared photos cannot reliably be assigned to this unit.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Advertised duration does not meet the household’s ≥12-month requirement. Gross area/photos do not prove physical certification.</p>
       </div>
       <div class="meta">
@@ -2219,7 +2232,7 @@ footer{
         <p class="addr">Central nightly apartment — IT032006C2XY3ZNMPP</p>
         <p class="zone">1 Dec Facebook visible scan · excluded-duration research record</p>
         <p class="specs"><span>One of five separately published CINs</span><span>Nightly tourist offer · price/area/address unknown</span><span>Photos not assignable to individual units</span></p>
-        <p class="note"><b>26 Nov advert markets five apartments by the night (one night or a little longer), near central Saba parking, not ≥12-month housing.</b> This is the separately listed CIN IT032006C2XY3ZNMPP from that five-unit post; the advert supplies no per-unit address, area or price. Retained as an identified excluded pointer, not a verified available flat. Five feed photos from the shared 25-image gallery were reviewed, but cannot be assigned reliably to individual CINs, so none is attached to this card. No invented per-unit features or map pins. <b>Not a recommendation.</b> No owner contacted. Full gallery not fetched: explicit duration restriction is sufficient to exclude the advertised offer. Physical idoneità, registered non-student ≥12-month lease, residenza for both and 17 January start are not established. No residenza ban inferred from silence.</p>
+        <p class="note">Excluded: nightly tourist letting, not a twelve-month home. One of five separately identified CINs in a shared post. Per-unit address, price and area unpublished; shared photos cannot reliably be assigned to this unit.</p>
         <p class="idon idon-risk"><b>Idoneità:</b> Advertised duration does not meet the household’s ≥12-month requirement. Gross area/photos do not prove physical certification.</p>
       </div>
       <div class="meta">
@@ -2235,8 +2248,9 @@ footer{
 </section>
 
 <section id="excluded">
-  <h2>Cheap-looking, but not a fit</h2>
-  <p class="sectionnote">Portal contradictions and hard exclusions, outside recommendations. Evidence dated individually: Chrome retry freshly confirms Industria 18 ending July 2027, Gioberti starting 31 January and Cerreto ending April with headline/description price conflict. Historical exclusions not silently overturned by new prices. No landlord commitments verified.</p>
+  <details class="research-details">
+  <summary>Excluded offers &amp; conflicts</summary>
+  <p>Hard restrictions and unresolved portal conflicts. Source links and dated evidence retained for reference.</p>
   <div class="excl"><ul>
     <li><b>Delpozzo16 Facebook short-let — NO RESIDENZA.</b> Post dated 27 Nov explicitly says no long period and no residenza, one to 28 nights. Five feed photos differ from all seven photos of the separate Immobiliare unit at Via del Pozzo 16: same landlord not established, so do not transfer the clause by address alone.</li>
     <li><b>Via Maiolica / Vesta ref.84410 (€650, 87 m²) and Fabio Severo / Vesta ref.63604 (€600, 74 m²): already let.</b> Both are still in the current Risorse inventory, but their lead photographs reviewed on 26 November contain <b>AFFITTATO</b>. Full galleries inspected. <a href="https://www.risorseimmobiliari.it/trieste/affitto-bilocale-trieste-5103039.html">Maiolica source</a> · <a href="https://www.risorseimmobiliari.it/trieste/affitto-bilocale-trieste-centro-5077457.html">Severo source</a>.</li>
@@ -2254,38 +2268,35 @@ footer{
     <li><b>Facebook no-residenza exclusions:</b> <a href="https://www.facebook.com/groups/affittoprivatotrieste/posts/1036121385790444/">Delpozzo 16</a> is only 1–29 nights and no residenza; <a href="https://www.facebook.com/groups/AFFITTI.TRIESTE.UFFICIALE/posts/2428899387850505/">Fabio Severo, seventh floor</a> explicitly refuses residenza (not the distinct fifth-floor civic 142 lead); <a href="https://www.facebook.com/groups/AFFITTI.TRIESTE.UFFICIALE/posts/2389751381765306/">San Giusto 70 m²</a> is November–March, €750 and no residenza. January–May/June and tourist-only offers do not meet the twelve-month requirement. LAB agency Opicina/San Pellegrino is marked affittato.</li>
     <li><b>Historical hard exclusion: TAG SRL / Via Nordio 11 / Viale XX Settembre no-residenza cluster.</b> Do not re-admit the same landlord/address through a new portal ID. This known restriction was not re-verified today; any new no-residenza offer is excluded outright. Via del Bosco 8 / RE/MAX is a different current ad, not the historical €510 no-residenza Bosco listing.</li>
   </ul></div>
+</details>
 </section>
 
-<section>
-  <h2>Location without invented certainty</h2>
-  <div class="money"><p>The map uses published portal coordinates or geocoded advertised addresses, which may be approximate; spaced pins are not surveyed addresses. A private ad giving only “near the centre” or “near Giulia” remains unmapped. Campus means <b>Piazzale Europa 1</b>; distances are <b>straight-line</b>, not walking estimates. Check the actual route and hills before choosing.</p><p>No fresh neighbourhood median has been established. The old district price ranges have been removed rather than presented as November data.</p></div>
-</section>
 
-<section><h2>Known costs in this snapshot</h2>
-<p>27 of 83 research cards have a recorded rent + charges subtotal ≤€700; 28 have unknown rent/charges and 28 exceed €700. 14 recorded subtotals are ≤€600. These are subtotals, often before utilities, and include historical/index-only/excluded offers. No utility allowance invented.</p><p>Muzio’s new advert says €630 + €70, conflicting with the older €690-rent advert. Roiano and Castagneto are €740 before remaining bills; Udine €850, Porta €750 and Caravaggio €800. They are comparisons, not new budget recommendations.</p>
-</section>
 
-<section><h2>What to do now</h2>
-<div class="money"><p><b>Enquiry order:</b> Bosco 8 (€550 conservative subtotal), private Industria (€520 subtotal; bidet/usable area unresolved), <b>Toti 14</b> (€450 incl. condominium, bills extra; single-tenant wording/couple acceptance and 40 m² certification need checking), <b>San Servolo</b> (€650 before bills; 82 m² and a 6–18 month transitorio offer, but only €50 utility headroom under the stretch ceiling), then near-Giulia (€470 rent, charges unknown).</p><p><b>Older secondary leads:</b> Cologna 4 and Leghissa remain conditional, not newly confirmed. Cologna’s unusually cheap old advert needs first-party/owner verification before a viewing. PCase’s €450 D’Annunzio ad dates from 2014; three Trieste Properties ads from 2024–2025 stay historical pointers. Do not treat them as new availability.</p><p><b>Every enquiry:</b> 17 January 2027, two adults, registered suitable non-student ≥12-month lease, residenza for both, owner idoneità cooperation and measured plan; request actual annual bills. No landlord contacted. Student-targeted properties remain eligible, but a student contract is not the answer.</p><p><b>Coverage limits:</b> six portal inventories overlap and PCase includes non-residential records. Facebook initially loaded only top posts. Visible-tab retries read 16 posts in affittitrieste and 153 captures across the other seven groups (26/22/21/22/15/21/26), including cross-posts. Each remaining group received 16 real-wheel steps. All eight groups sampled, none claimed exhaustive. Risorse watermarks were not re-reviewed for every ad. Missing from an inventory does not establish that a flat is let.</p></div>
-</section>
 
-<section>
-  <h2>What to ask before you view</h2>
+
+
+
+<section id="viewing-checks">
+  <h2>Before a viewing</h2>
   <ol class="ask">
-    <li><b>È disponibile per una coppia con decorrenza del contratto dal 17 gennaio 2027?</b> Online presence is not availability, and an enquiry does not reserve a flat.</li>
-    <li><b>Possiamo prendere entrambi la residenza? Il contratto sarà registrato?</b> A no-residenza restriction is fatal for this household, irrespective of the reason.</li>
-    <li><b>È possibile un contratto 3+2 oppure transitorio, non per studenti?</b> Ask duration, lawful temporary reason if applicable, recesso and notice. Student-targeted flat eligibility does not make the student contract compatible.</li>
-    <li><b>Quanto costano spese, riscaldamento, acqua, luce, gas, TARI e internet?</b> Request actual annual statements, not an assumed €55 charge. Add deposit and agency commission separately.</li>
-    <li><b>Il proprietario collabora per l’idoneità alloggiativa?</b> Trieste’s 2026 form asks for a registered lease, owner conformity declaration and a plan showing room/total areas, heights, uses, bathroom fixtures and extraction details. Published processing deadline: <b>within 45 days</b>. A studio needs at least 38 m² for two under the ordinary rule; no blanket 45 m² minimum was found in the current procedural documents, and advertised commercial area alone is insufficient. <a href="https://www.comune.trieste.it/it/servizi-227101/cittadini-stranieri-extracomunitari-attestazione-di-idoneita-abitativa-210546">Comune guidance</a>.</li>
-    <li><b>Quali mobili ed elettrodomestici restano?</b> Confirm a real double bed, cooking facilities and oven, furnishings, heating and any unfinished works.</li>
+    <li><b>Availability &amp; tenants.</b> Confirm 17 January, two adults and at least twelve months. Verify advertiser identity before any payment.</li>
+    <li><b>Contract &amp; residenza.</b> Require a registered 3+2, 4+4 or suitable non-student transitorio. Student-targeted flats are eligible, but the student contract must change. No residenza means no.</li>
+    <li><b>Full cost.</b> Request annual bills, included utilities and caps, TARI, internet, deposit and agency fee. Unpublished charges are unknown, not zero.</li>
+    <li><b>Idoneità.</b> Ask for owner cooperation and an approved measured plan: habitable areas ≥14 m²/person for multi-room homes, double bedroom and separate living room ≥14 m² each; studios ≥38 m² for two. Check ceilings ≥2.70 m, openable windows ≥⅛ of floor area, kitchen extraction, and WC, bidet, basin, bath/shower with bathroom window or mechanical extraction. Photos and gross advertised area do not certify compliance. <a href="https://www.comune.trieste.it/it/servizi-227101/cittadini-stranieri-extracomunitari-attestazione-di-idoneita-abitativa-210546">Comune guidance</a> (published deadline: within 45 days).</li>
+    <li><b>Daily life.</b> Confirm furniture, bed, oven, washing machine, heating, fibre and the actual campus route.</li>
   </ol>
 </section>
 
-<section><h2>How this was compiled</h2>
-<p class="sectionnote">1 December 2026 refresh. Source records before crossportal deduplication; not unique usable homes. Raw research stays local.</p><table class="cov"><thead><tr><th>Source</th><th>Fresh coverage / limitation</th><th>Records</th></tr></thead><tbody><tr><td>Casa.it</td><td>Fresh inventory: +7 / 9 not seen. Only new ≤€700 ID matches existing XX Settembre ref.25175.</td><td>243</td></tr><tr><td>Subito</td><td>Fresh inventory: +1 / 13 not seen. Toti detail live; all six photos reviewed.</td><td>140</td></tr><tr><td>RisorseImmobiliari</td><td>Unchanged 19 refs. No blanket fresh watermark/gallery availability claim.</td><td>19</td></tr><tr><td>Immobiliare</td><td>Firefox, both rent ≤€700 pages: +8 IDs, none not seen. Five duplicates merged; San Servolo, San Lorenzo and undersized Cavana assessed.</td><td>38</td></tr><tr><td>Idealista</td><td>Firefox returned 24 cards, no next-page link. +0 / 5 not seen; not proof of letting/deletion.</td><td>24</td></tr><tr><td>PCase</td><td>Modern article-card layout recovered across 3 pages after legacy parser failed. Includes commercial/room inventory. Cheap housing details date from 2014–2025.</td><td>28</td></tr><tr><td>Facebook</td><td>Visible retries sampled all eight groups: affittitrieste 16 posts, other seven 153 captures over 16 wheel steps each; cross-posts included, not exhaustive. Nine identified short-duration records added (including five separately listed tourist CINs), no new priority lead. Generic unlocated offers remain unverified pointers, not invented flats.</td><td>Not in portal total</td></tr><tr><td>Other sources</td><td>No fresh university-board coverage. Rentola not used to prove availability. Known dead ends not blindly repeated.</td><td>—</td></tr></tbody></table><p class="micro">492 overlapping portal records, including non-residential ads. Not seen does not mean let. Detail and photo checks dated individually; old gallery evidence not silently refreshed. No landlord availability, measured idoneità, residenza or January contract has been confirmed.</p>
+<section>
+  <details class="research-details">
+    <summary>Sources &amp; limitations</summary>
+    <p>Updated 1 December 2026 from Casa.it, Subito, Immobiliare, Idealista, RisorseImmobiliari and PCase: 492 overlapping source records, not unique homes. All eight Facebook groups were sampled, not exhaustively.</p>
+    <p>Detail and photo checks have different dates. Historical ads and index-only pointers remain labelled; online presence does not confirm availability, and absence does not prove a flat is let. No owner has confirmed the January start, residenza or certification. Full research notes are retained locally.</p>
+  </details>
 </section>
 
-<footer><span>Refresh 1 Dec 2026 · other checks dated individually · owner availability unconfirmed</span><span>83 research cards · 6 portal inventories refreshed · all 8 Facebook groups sampled, not exhaustive</span></footer>
+<footer><span>Updated 1 December 2026</span><span>83 research cards · availability unconfirmed</span></footer>
 
 <script>
 (function () {
