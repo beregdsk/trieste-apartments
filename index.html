@@ -77,7 +77,7 @@ body{
 }
 .wrap{max-width:1000px;margin:0 auto;padding:0 24px 96px}
 a{color:var(--accent)}
-a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
+a:focus-visible,button:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:2px}
 
 /* ---------- masthead ---------- */
 .masthead{padding:36px 0 28px;border-bottom:1px solid var(--ink);}
@@ -219,6 +219,10 @@ h2{
   font-family:"IBM Plex Mono",monospace;font-size:11.5px;background:none;border:0;
   color:var(--accent);cursor:pointer;text-decoration:underline;padding:4px;
 }
+.shortlist-sort{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.shortlist-sort[hidden]{display:none}
+.shortlist-sort label{font-weight:600}
+.shortlist-sort select{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--line);padding:6px 8px;max-width:100%}
 .fempty{
   margin:0;padding:34px 20px;text-align:center;color:var(--muted);font-size:15px;
   border-bottom:1px solid var(--line);
@@ -723,7 +727,14 @@ footer{
 
 <section>
   <h2>The shortlist</h2>
-  <p class="sectionnote">110 research cards, including pricier comparisons and historical or excluded leads. Priority enquiries come first. Shared checks are listed <a href="#viewing-checks">below</a>; notes focus on each flat’s differences.</p>
+  <p class="sectionnote">110 research cards, including historical or excluded leads. Price means rent + published charges, before any unlisted bills. Unknown totals come last in price order. Card numbers identify the matching map pins, not the current sort position. For enquiry priorities, see <a href="#ranked">Start here</a>.</p>
+  <div class="shortlist-sort" id="shortlist-sort" hidden>
+    <label for="f-sort">Sort shortlist</label>
+    <select id="f-sort">
+      <option value="price">Price: low to high</option>
+      <option value="recommended">Recommended order</option>
+    </select>
+  </div>
 
   <div class="rows">
 
@@ -2769,10 +2780,26 @@ footer{
   var $ = function (id) { return document.getElementById(id); };
   var state = { budget: 820, size: 0, rooms: 0, lift: 0, out: 0, long: 0, priv: 0 };
 
+  var sort = $('f-sort');
+  var empty = $('f-empty');
+  function sortShortlist() {
+    var ordered = rows.slice();
+    if (sort.value === 'price') {
+      var subtotal = function (row) { return +row.dataset.est || Infinity; };
+      ordered.sort(function (a, b) { return subtotal(a) - subtotal(b); });
+    }
+    var fragment = document.createDocumentFragment();
+    ordered.forEach(function (row) { fragment.appendChild(row); });
+    empty.before(fragment);
+  }
+  $('shortlist-sort').hidden = false;
+  sort.value = 'price';
+  sort.addEventListener('change', sortShortlist);
+  sortShortlist();
+
   function passes(el) {
     var d = el.dataset;
-    // est 0 means the ad published no price at all -- keep it visible rather
-    // than hiding it behind a budget it never stated
+    // est 0 means no published subtotal. Keep these records visible.
     if (state.budget < 820 && +d.est && +d.est > state.budget) return false;
     if (+d.size && +d.size < state.size) return false;   // unknown size always passes
     if (state.rooms === 1 && +d.rooms !== 1) return false;
@@ -2785,15 +2812,14 @@ footer{
   }
 
   function apply() {
-    var n = 0, firstVisible = null;
+    var n = 0;
     rows.forEach(function (r) {
       var ok = passes(r);
       r.hidden = !ok;
-      if (ok) { n++; if (!firstVisible) firstVisible = r.id.replace('row-', ''); }
+      if (ok) n++;
     });
     pins.forEach(function (p) { p.hidden = !passes(p); });
     $('f-n').textContent = n;
-    var empty = document.getElementById('f-empty');
     if (empty) empty.hidden = n > 0;
     var active = document.querySelector('.pin.is-active');
     var firstPin = pins.filter(function (p) { return !p.hidden; })[0];
