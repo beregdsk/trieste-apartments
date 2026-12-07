@@ -233,84 +233,8 @@ h2{
   margin:0;padding:34px 20px;text-align:center;color:var(--muted);font-size:15px;
   border-bottom:1px solid var(--line);
 }
-.pin[hidden]{display:none!important}
 .row[hidden]{display:none!important}
 
-/* ---------- map ---------- */
-:root{--map-l:1;--map-d:0}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--map-l:0;--map-d:1}}
-:root[data-theme="dark"]{--map-l:0;--map-d:1}
-.mapwrap{display:grid;grid-template-columns:minmax(0,1fr) 264px;gap:20px;align-items:start}
-.mapcanvas{
-  position:relative;width:100%;border:1px solid var(--line);
-  background:var(--surface-2);overflow:hidden;
-}
-.basemap{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
-.basemap.light{opacity:var(--map-l)}
-.basemap.dark{opacity:var(--map-d)}
-.pin{
-  position:absolute;transform:translate(-50%,-50%);
-  width:25px;height:25px;border-radius:50%;cursor:pointer;
-  font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;
-  font-variant-numeric:tabular-nums;line-height:1;padding:0;
-  border:2px solid var(--surface);color:#fff;
-  box-shadow:0 1px 4px rgba(0,0,0,.45);
-  transition:transform .12s ease, box-shadow .12s ease;
-}
-.pin:hover{z-index:5;box-shadow:0 0 0 3px var(--accent-soft),0 1px 4px rgba(0,0,0,.45)}
-.pin.is-active{
-  box-shadow:0 0 0 3px var(--ink),0 1px 5px rgba(0,0,0,.5);
-  border-color:var(--ink);
-}
-.pin.band-a{background:#2C6B57}
-.pin.band-b{background:#0E6B77}
-.pin.band-c{background:#95382A}
-.pin.band-u{background:#8A6011}
-:root[data-theme="dark"] .pin{border-color:#0C161A}
-
-.mappanel{
-  background:var(--surface);border:1px solid var(--line);padding:16px 18px 18px;
-  box-shadow:var(--shadow);position:sticky;top:16px;
-}
-.mplabel{
-  font-family:"IBM Plex Mono",monospace;font-size:10px;letter-spacing:.14em;
-  text-transform:uppercase;color:var(--muted);
-}
-.mprank{
-  font-family:"IBM Plex Mono",monospace;font-size:12px;color:var(--accent);
-  margin:8px 0 0;letter-spacing:.1em;
-}
-.mpaddr{font-family:"Bodoni Moda",Georgia,serif;font-size:19px;margin:2px 0 0;line-height:1.2}
-.mpzone{font-size:12.5px;color:var(--muted);margin:4px 0 0}
-.mpcost{display:grid;gap:1px;background:var(--line-soft);border:1px solid var(--line-soft);margin:14px 0 0}
-.mpcost > div{background:var(--surface);display:flex;justify-content:space-between;gap:10px;padding:6px 9px}
-.mpcost dt{font-size:12.5px;color:var(--muted)}
-.mpcost dd{
-  margin:0;font-family:"IBM Plex Mono",monospace;font-size:12.5px;
-  font-variant-numeric:tabular-nums;color:var(--ink);
-}
-.mpcost dd.unknown{color:var(--ochre)}
-.mpspecs{
-  font-family:"IBM Plex Mono",monospace;font-size:11.5px;color:var(--ink-2);
-  margin:12px 0 0;line-height:1.5;
-}
-.mplinks{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 0;
-  font-family:"IBM Plex Mono",monospace;font-size:11.5px}
-.mpjump{display:inline-block;margin:12px 0 0;font-size:13px}
-.mapkey{
-  display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;margin:14px 0 0;
-  font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);
-}
-.mapkey .sw{width:11px;height:11px;border-radius:50%;display:inline-block;
-  margin-right:7px;vertical-align:-1px}
-.mapkey .sw.band-a{background:#2C6B57}
-.mapkey .sw.band-b{background:#0E6B77}
-.mapkey .sw.band-c{background:#95382A}
-.mapkey .sw.band-u{background:#8A6011}
-.pin.band-d,.mapkey .sw.band-d{background:#95382A}
-.pin.band-e,.mapkey .sw.band-e{background:#59616A}
-.pin.band-c,.mapkey .sw.band-c{background:#815018}
-.row[hidden],.pin[hidden],.mappanel[hidden]{display:none!important}
 .decision,.trip{font-size:.875rem;line-height:1.55;margin:.35rem 0;color:var(--muted)}
 .table-scroll{overflow:auto}
 .calc-inputs,.calc-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(175px,1fr));gap:1rem}
@@ -320,13 +244,8 @@ h2{
 .calc-use{background:transparent;color:inherit;border:1px solid var(--line);padding:.35rem .55rem;font:inherit;cursor:pointer}
 #f-lane{max-width:100%;font:inherit}
 #coverage td{vertical-align:top;min-width:120px}
-.mapkey .attrib{margin-left:auto}
 .row:target .addr{color:var(--accent)}
 .row:target{background:var(--accent-soft)}
-@media (max-width:820px){
-  .mapwrap{grid-template-columns:1fr}
-  .mappanel{position:static}
-}
 
 /* ---------- listing rows ---------- */
 .rows{border-top:1px solid var(--ink);margin-top:8px}
@@ -367,8 +286,6 @@ h2{
 .chip.ct2{background:var(--accent-soft);color:var(--accent)}
 .chip.one{background:var(--surface-2);color:var(--ink-2)}
 .chip{max-width:100%;white-space:normal;overflow-wrap:anywhere}
-#ranked{overflow-x:auto}
-#ranked table{min-width:680px}
 .chip.idon-clears{background:var(--moss-soft);color:var(--moss)}
 .chip.idon-tight{background:var(--ochre-soft);color:var(--ochre)}
 .chip.idon-risk{background:var(--rust-soft);color:var(--rust)}
@@ -496,7 +413,7 @@ footer{
   <p class="kicker">UPDATED 5 DECEMBER 2026</p>
   <h1>Apartments in Trieste</h1>
   <p class="standfirst">A research shortlist of whole flats for two adults, with transport estimates to Piazzale Europa.</p>
-  <nav class="jumpbar" aria-label="Page shortcuts"><a href="#ranked">Who to contact</a><a href="#filters">Find a flat</a><a href="#shortlist">Listing cards</a><a href="#coverage">Where to search next</a></nav>
+  <nav class="jumpbar" aria-label="Page shortcuts"><a href="#filters">Find a flat</a><a href="#shortlist">Listing cards</a><a href="#coverage">Where to search next</a></nav>
 </header>
 
 <section id="requirements">
@@ -560,194 +477,9 @@ footer{
   </div>
 </section>
 
-<section id="ranked">
-  <h2>Start here</h2>
-  <p class="sectionnote">Who to contact first, not which flats are verified. The order balances freshness and availability evidence, published fit and utility. The weights are heuristics, not measured probabilities. Missing details are questions to ask, not automatic exclusions.</p>
-
-  <div class="table-scroll"><table class="cov">
-    <thead>
-      <tr><th>Priority</th><th>Flat</th><th>Rent + charges</th><th>Commute</th><th>Idoneità</th><th>The case, and the catch</th></tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td class="num" data-label="Priority">1</td>
-        <td><b><a href="#row-dec4-late-baiamonti">Early Via Antonio Baiamonti — private, civic withheld</a></b></td>
-<td data-label="Before bills" class="num ok">€600</td>
-        <td data-label="Campus journey">Campus commute unknown — exact address needed.</td>
-        <td class="part" data-label="Idoneità">Uncertain</td>
-        <td>€600 including condo charges. Private whole flat with separate bedroom and kitchen/living space. Check 17 January, two tenants, six months or longer, residenza and bills.</td>
-      </tr>
-      <tr>
-        <td class="num" data-label="Priority">2</td>
-        <td><b><a href="#row-dec4-late-mirti8">Via dei Mirti 8 — Roiano</a></b></td>
-<td data-label="Before bills" class="num ok">€600</td>
-        <td data-label="Campus journey"><details><summary>Bus: AM 25 min · PM 28 min</summary>AM to campus: 25 min (08:02–08:26, bus 8/51, 1 transfer(s); ~255 m to ROIANO) · PM return: 28 min (18:00–18:27, bus 17//8, 1 transfer(s); ~347 m to via Valerio 20 (università)) · Bike to campus: ~16 min (3.67 km, ~167 m climb) · bike return: ~14 min (4.1 km, ~78 m climb) · Mapped grocery: ~5 min on foot (0.35 km to Conad City); not an exhaustive store search <a href="https://www.google.com/maps/dir/?api=1&amp;origin=45.665712%2C13.7738506&amp;destination=45.65869%2C13.79512&amp;travelmode=transit" rel="noreferrer">Check journey</a></details></td>
-        <td class="ok" data-label="Idoneità">Plausible</td>
-        <td>€550 + €50 on the live primary portal, reduced from €600 rent. Separate living room, bedroom and eat-in kitchen. 3+2 advertised. Ask for availability, heating and complete charges.</td>
-      </tr>
-      <tr>
-        <td class="num" data-label="Priority">3</td>
-        <td><b><a href="#row-nov-giulia470">Near Centro Commerciale Giulia — street withheld</a></b></td>
-<td data-label="Before bills" class="num part">€470 + ?</td>
-        <td data-label="Campus journey">Campus commute unknown — exact address needed.</td>
-        <td class="ok" data-label="Idoneità">Plausible</td>
-        <td>Dining room with balcony, kitchenette, bedroom and small extra room advertised. €470 is rent only; charges, lease and exact street unpublished. Three photos do not establish kitchen or bathroom fittings. Verify advertiser identity and address before payment. Original Subito detail opened on 4 Dec; 17 January start unconfirmed.</td>
-      </tr>
-      <tr>
-        <td class="num" data-label="Priority">4</td>
-        <td><b><a href="#row-nov30-industria18">Via dell’Industria 18</a></b></td>
-<td data-label="Before bills" class="num ok">€550</td>
-        <td data-label="Campus journey">Campus commute unknown — exact address needed.</td>
-        <td class="part" data-label="Idoneità">Uncertain</td>
-        <td>All three current portal details still say ‘until July 2027’, without the day. Descriptions say €450 + €100, but structured fields appear to double-count fees. Ask the agent for the start, exact end date, extension and written monthly quote.</td>
-      </tr>
-      <tr>
-        <td class="num" data-label="Priority">5</td>
-        <td><b><a href="#row-dec5-gabetti741">San Giacomo — Gabetti ref. 741</a></b></td>
-<td data-label="Before bills" class="num ok">€610</td>
-        <td data-label="Campus journey">Campus commute unknown — exact address needed.</td>
-        <td class="part" data-label="Idoneità">Uncertain</td>
-        <td>The agent quotes €610 including charges and itemizes €50 in monthly charges (€560 base by subtraction); utilities are extra. Second bedroom and furnished living area; two bedroom photos are marked furnishing concepts. The service bath/laundry is off the common landing. Ask whether it is exclusive, whether the private shower room has a bidet, and whether the agent can confirm 17 January, residenza and owner cooperation with the paperwork.</td>
-      </tr>
-      <tr>
-        <td class="num" data-label="Priority">6</td>
-        <td><b><a href="#row-nov-giuliani">Via dei Giuliani — civic number withheld</a></b></td>
-<td data-label="Before bills" class="num ok">€700</td>
-        <td data-label="Campus journey">Campus commute unknown — exact address needed.</td>
-        <td class="ok" data-label="Idoneità">Plausible</td>
-        <td>Couples considered; separate eat-in kitchen, combined living/sleeping room. Transitorio or foresteria only: confirm a suitable residential term. €700 subtotal excludes heating and bills. Bathroom fixtures not established in the 16-photo review.</td>
-      </tr>
-    </tbody>
-  </table></div>
-
-  <p class="chartfoot">Check the start date, registered lease for two, residenza and total cost before viewing. Photographs cannot certify suitability.</p>
-</section>
-
-<section id="map">
-  <h2>Where they are</h2>
-  <p class="sectionnote">Select a numbered pin to view a flat. Locations are approximate; withheld addresses are not mapped. Map colours use rent + published charges, not all-in cost. See each card for separate bus or bike estimates where the exact address is known.</p>
-
-  <div class="mapwrap">
-    <div class="mapcanvas" style="aspect-ratio:1754/2439">
-      <img class="basemap light" src="./assets/56fdf6593a03a6358ce6a0d52330f2f42e70261fdde72381af6d697ba6dcd535.jpg" alt="Map of central Trieste" width="1754" height="2439">
-      <img class="basemap dark" src="./assets/b492d9a4c755bdb35e448d19a20ea421124ab56abc6762be870d6333f6289305.jpg" alt="" aria-hidden="true" width="1754" height="2439">
-      <button class="pin band-a" style="left:36.88%;top:29.26%" data-k="dec4-late-mirti8" data-est="600" data-lane="active" data-size="65" data-rooms="2" data-lift="0" data-out="0" data-long="1" data-priv="0" aria-label="02, Via dei Mirti 8 — Roiano, 600 euro rent plus published charges">2</button>
-      <button class="pin band-c" style="left:44.35%;top:56.89%" data-k="nov-giuliani" data-est="700" data-lane="active" data-size="59" data-rooms="1" data-lift="0" data-out="0" data-long="0" data-priv="0" aria-label="06, Via dei Giuliani — civic number withheld, 700 euro rent plus published charges">6</button>
-      <button class="pin band-c" style="left:26.80%;top:61.30%" data-k="nov27-muzio5" data-est="700" data-lane="active" data-size="50" data-rooms="2" data-lift="0" data-out="0" data-long="0" data-priv="0" aria-label="07, Via Girolamo Muzio 5, 700 euro rent plus published charges">7</button>
-      <button class="pin band-b" style="left:33.19%;top:24.69%" data-k="nov-scalasanta42" data-est="650" data-lane="active" data-size="46" data-rooms="2" data-lift="0" data-out="0" data-long="0" data-priv="0" aria-label="08, Scala Santa 42, 650 euro rent plus published charges">8</button>
-      <button class="pin band-c" style="left:42.95%;top:52.81%" data-k="nov-imm-133821288" data-est="700" data-lane="active" data-size="76" data-rooms="2" data-lift="0" data-out="0" data-long="0" data-priv="0" aria-label="10, Largo della Barriera Vecchia 12, 700 euro rent plus published charges">10</button>
-      <button class="pin band-d" style="left:61.27%;top:42.13%" data-k="nov-imm-134467449" data-est="703" data-lane="fallback" data-size="72" data-rooms="2" data-lift="0" data-out="1" data-long="1" data-priv="0" hidden aria-label="12, Pendice dello Scoglietto 5/5, 703 euro rent plus published charges">12</button>
-      <button class="pin band-d" style="left:49.47%;top:54.39%" data-k="nov-dazeglio22" data-est="730" data-lane="fallback" data-size="80" data-rooms="4" data-lift="0" data-out="0" data-long="0" data-priv="0" hidden aria-label="13, Via Massimo d’Azeglio 22, 730 euro rent plus published charges">13</button>
-      <button class="pin band-d" style="left:53.58%;top:59.35%" data-k="dec3-settefontane27" data-est="770" data-lane="fallback" data-size="60" data-rooms="2" data-lift="1" data-out="1" data-long="1" data-priv="0" hidden aria-label="14, Via delle Settefontane 27, 770 euro rent plus published charges">14</button>
-      <button class="pin band-d" style="left:40.94%;top:59.54%" data-k="nov-venier" data-est="750" data-lane="fallback" data-size="53" data-rooms="2" data-lift="0" data-out="1" data-long="0" data-priv="0" hidden aria-label="17, Via San Marco / older Venier label — SpazioCasa ref. 25290, 750 euro rent plus published charges">17</button>
-      <button class="pin band-d" style="left:29.61%;top:52.45%" data-k="nov-pescheria" data-est="720" data-lane="fallback" data-size="49" data-rooms="2" data-lift="0" data-out="0" data-long="0" data-priv="0" hidden aria-label="21, Via Pescheria — civic withheld, 720 euro rent plus published charges">21</button>
-      <button class="pin band-d" style="left:43.47%;top:46.80%" data-k="nov-imm-134993765" data-est="735" data-lane="fallback" data-size="40" data-rooms="1" data-lift="1" data-out="0" data-long="0" data-priv="1" hidden aria-label="23, Via San Francesco d’Assisi 11, 735 euro rent plus published charges">23</button>
-      <button class="pin band-d" style="left:55.85%;top:63.18%" data-k="nov-dannunzio" data-est="780" data-lane="fallback" data-size="81" data-rooms="3" data-lift="1" data-out="1" data-long="0" data-priv="0" hidden aria-label="25, Viale d’Annunzio area — civic withheld, 780 euro rent plus published charges">25</button>
-      <button class="pin band-d" style="left:53.50%;top:70.21%" data-k="nov-istria108" data-est="780" data-lane="fallback" data-size="94" data-rooms="3" data-lift="1" data-out="1" data-long="0" data-priv="0" hidden aria-label="26, Via dell’Istria 108 / 110/5 — portals disagree, 780 euro rent plus published charges">26</button>
-      <button class="pin band-d" style="left:32.96%;top:31.47%" data-k="dec3-barbariga4" data-est="800" data-lane="fallback" data-size="50" data-rooms="2" data-lift="1" data-out="0" data-long="0" data-priv="0" hidden aria-label="28, Via Barbariga 4, 800 euro rent plus published charges">28</button>
-      <button class="pin band-c" style="left:51.69%;top:64.32%" data-k="dec3-tesa31" data-est="684" data-lane="research" data-size="60" data-rooms="2" data-lift="0" data-out="0" data-long="1" data-priv="0" hidden aria-label="39, Via della Tesa 31, 684 euro rent plus published charges">39</button>
-      <button class="pin band-e" style="left:66.18%;top:63.32%" data-k="dec3-lamarmora18" data-est="860" data-lane="research" data-size="48" data-rooms="1" data-lift="1" data-out="0" data-long="1" data-priv="0" hidden aria-label="49, Via Lamarmora 18, 860 euro rent plus published charges">49</button>
-    </div>
-
-    <p id="map-empty" class="sectionnote" hidden>No mapped flats in this view.</p>
-    <aside class="mappanel" aria-live="polite">
-      <img class="mpphoto" id="mp-photo" alt="">
-      <div class="mplabel">Selected</div>
-      <p class="mprank" id="mp-rank">01</p>
-      <p class="mpaddr" id="mp-addr"></p>
-      <p class="mpzone" id="mp-zone"></p>
-      <dl class="mpcost">
-        <div><dt>Rent</dt><dd id="mp-rent"></dd></div>
-        <div><dt>Spese</dt><dd id="mp-spese"></dd></div>
-        <div><dt>Rent + charges</dt><dd id="mp-total"></dd></div>
-      </dl>
-      <p class="mpspecs" id="mp-specs"></p>
-      <p class="mplinks" id="mp-links"></p>
-      <a class="mpjump" id="mp-jump" href="#row-dec4-late-mirti8">Full detail below &darr;</a>
-    </aside>
-  </div>
-
-  <div class="mapkey">
-    <span><i class="sw band-a"></i>≤ €600</span>
-<span><i class="sw band-b"></i>€601–650</span>
-<span><i class="sw band-c"></i>€651–700</span>
-<span><i class="sw band-d"></i>€701–800</span>
-<span><i class="sw band-e"></i>over €800</span>
-<span><i class="sw band-u"></i>Subtotal unknown</span>
-    <span class="attrib">Basemap &copy; OpenStreetMap contributors</span>
-  </div>
-</section>
-
-<script>
-(function () {
-  var D = {"dec4-late-mirti8": {"rank": 2, "addr": "Via dei Mirti 8 — Roiano", "zone": "4 Dec verification · Solo Affitti ref. AA1031", "rent": 550, "spese": 50, "total": 600, "specs": ["65 m² advertised", "Separate living room and double bedroom", "Partly furnished per prose · autonomous heat", "3+2 advertised"], "links": [["Immobiliare", "https://www.immobiliare.it/annunci/134343163/"]], "photo": "./assets/8727a092b90249b3a37e92dcd01dfb6f6c61c0c129eedbe6e8f0a48b8dd31f6b.jpg"}, "nov-giuliani": {"rank": 6, "addr": "Via dei Giuliani — civic number withheld", "zone": "Trieste · address as advertised", "rent": 640, "spese": 60, "total": 700, "specs": ["59 m²", "1 main room + separate kitchen", "2nd floor", "€700 + utilities"], "links": [["Casa.it", "https://www.casa.it/immobili/55310534/"], ["Idealista", "https://www.idealista.it/immobile/37611297/"], ["Subito", "https://www.subito.it/appartamenti/rif-25249-appartamento-monolocale-trieste-670520235.htm"]], "photo": "./assets/81425b5c5c19d5370684af4ca7e53b108fb21e29f5fa9e1f152c56b4909bbc2c.jpg"}, "nov27-muzio5": {"rank": 7, "addr": "Via Girolamo Muzio 5", "zone": "San Vito · published address geocoded, not surveyed", "rent": 630, "spese": 70, "total": 700, "specs": ["~50 m² · separate bedroom + kitchen/living", "3rd floor · no lift", "New Imm: €630 + €70 = €700 before bills", "Older Idealista/Subito: €690 rent; price conflict"], "links": [["Subito", "https://www.subito.it/appartamenti/appartamento-in-via-muzio-trieste-667094043.htm"], ["Immobiliare · new advert", "https://www.immobiliare.it/annunci/135187023/"], ["Idealista · conflicting €690 rent", "https://www.idealista.it/immobile/37446675/"], ["Facebook San Vito video · identity unconfirmed", "https://www.facebook.com/groups/affittitrieste/posts/30422024260720000/"]], "photo": "./assets/77c727c8e3cc7d8f07c8791cac24cdb977c82edd0cb7cef17021474a1bc8237c.jpg"}, "nov-scalasanta42": {"rank": 8, "addr": "Scala Santa 42", "zone": "Trieste · address as advertised", "rent": 550, "spese": 100, "total": 650, "specs": ["46 m²", "2 rooms", "2nd floor · no lift", "Parking"], "links": [["Casa.it", "https://www.casa.it/immobili/55303889/"], ["Idealista", "https://www.idealista.it/immobile/37601752/"], ["Immobiliare", "https://www.immobiliare.it/annunci/135072453/"]], "photo": "./assets/71c8173880c805c73e348a09bf5616d33dc819b85f437730f153b096fe7c006f.jpg"}, "nov-imm-133821288": {"rank": 10, "addr": "Largo della Barriera Vecchia 12", "zone": "Trieste · Immobiliare detail checked 26 Nov 2026", "rent": 675, "spese": 25, "total": 700, "specs": ["76 m² advertised", "2 rooms", "5° piano", "€700 rent + published charges"], "links": [["Immobiliare", "https://www.immobiliare.it/annunci/133821288/"]], "photo": "./assets/4bee645a36bab8da89d1f19e78045d038bd58fe0463a2387835b1c5549a45ea3.jpg"}, "nov-imm-134467449": {"rank": 12, "addr": "Pendice dello Scoglietto 5/5", "zone": "Trieste · Immobiliare detail checked 26 Nov 2026", "rent": 640, "spese": 63, "total": 703, "specs": ["72 m² advertised", "2 rooms", "1°", "€703 rent + published charges"], "links": [["Immobiliare", "https://www.immobiliare.it/annunci/134467449/"]], "photo": "./assets/f30c24b6a6aed144cf8a9af9fb0704f38fd945292198e0a394483433b3af917e.jpg"}, "nov-dazeglio22": {"rank": 13, "addr": "Via Massimo d’Azeglio 22", "zone": "Trieste · address as advertised", "rent": 700, "spese": 30, "total": 730, "specs": ["80 m²", "4 rooms", "2nd floor", "Annual contract"], "links": [["Casa.it", "https://www.casa.it/immobili/55026296/"], ["Idealista", "https://www.idealista.it/immobile/37215488/"]], "photo": "./assets/ae1b1a705497cc91bdd560dd2ffc1c5e452be7a350586c46478774d666101d8d.jpg"}, "dec3-settefontane27": {"rank": 14, "addr": "Via delle Settefontane 27", "zone": "3 Dec sweep · full detail and gallery", "rent": 650, "spese": 120, "total": 770, "specs": ["60 m² advertised", "3+2 advertised · sixth floor with lift", "Central heat · portal map pin approximate"], "links": [["Immobiliare", "https://www.immobiliare.it/annunci/135238885/"], ["Casa.it", "https://www.casa.it/immobili/55346067/"]], "photo": "./assets/a60fd02ff572b809b571b14468ecfe59db9a20290eda6b2253012b663b6cd015.jpg"}, "nov-venier": {"rank": 17, "addr": "Via San Marco / older Venier label — SpazioCasa ref. 25290", "zone": "Advertiser uses Via San Marco · civic withheld", "rent": 630, "spese": 120, "total": 750, "specs": ["53 m²", "2 rooms", "3rd floor · no lift", "Central heating"], "links": [["SpazioCasa original", "https://spaziocasatrieste.it/affitti/residenziale-affitti/san-marco-via-25290.html"], ["Casa.it", "https://www.casa.it/immobili/55068261/"], ["Subito", "https://www.subito.it/appartamenti/rif-25290-appartamento-bilocale-trieste-670632540.htm"]], "photo": "./assets/a10c26eda1c92ce2f355adb94b37094389d4e0ef001d228e953883f69d929c82.jpg"}, "nov-pescheria": {"rank": 21, "addr": "Via Pescheria — civic withheld", "zone": "Trieste · address as advertised", "rent": 650, "spese": 70, "total": 720, "specs": ["49 m²", "2 rooms", "4th floor · no lift", "Autonomous heat"], "links": [["Casa.it", "https://www.casa.it/immobili/55242864/"], ["Subito", "https://www.subito.it/appartamenti/rif-25275-appartamento-bilocale-trieste-670520270.htm"]], "photo": "./assets/0d890e60faeaa196c6cb29b6972b2aa3be727e9c77a0fc7b12a4232dc4d9a9ba.jpg"}, "nov-imm-134993765": {"rank": 23, "addr": "Via San Francesco d’Assisi 11", "zone": "Trieste · Immobiliare detail checked 26 Nov 2026", "rent": 700, "spese": 35, "total": 735, "specs": ["40 m² advertised", "1 room", "2°, con ascensore", "€735 rent + published charges"], "links": [["Immobiliare", "https://www.immobiliare.it/annunci/134993765/"]], "photo": "./assets/a9d92ca9ba4fbc92cf5e7cada2582ed36fcb5028563f1aaa6d39a74cd069e97f.jpg"}, "nov-dannunzio": {"rank": 25, "addr": "Viale d’Annunzio area — civic withheld", "zone": "Trieste · address as advertised", "rent": 700, "spese": 80, "total": 780, "specs": ["81 m²", "3 rooms", "4th floor · lift", "Two terraces"], "links": [["Casa.it", "https://www.casa.it/immobili/55158387/"], ["Subito", "https://www.subito.it/appartamenti/rif-25279-appartamento-trilocale-trieste-670632522.htm"]], "photo": "./assets/e33e7649c89188e4149952b23acf4578a224c6c0318f7746826637d2f5aed9ef.jpg"}, "nov-istria108": {"rank": 26, "addr": "Via dell’Istria 108 / 110/5 — portals disagree", "zone": "Trieste · address as advertised", "rent": 690, "spese": 90, "total": 780, "specs": ["94 m²", "3 rooms", "2nd floor · lift", "Two balconies"], "links": [["Casa.it", "https://www.casa.it/immobili/55259957/"], ["Idealista", "https://www.idealista.it/immobile/37541917/"], ["Immobiliare", "https://www.immobiliare.it/annunci/134937593/"]], "photo": "./assets/3e03e06bfacdbfc22c7bca94f4d9c5448ef2b6b5b99232435138df1d0153fa40.jpg"}, "dec3-barbariga4": {"rank": 28, "addr": "Via Barbariga 4", "zone": "3 Dec sweep · full detail and gallery", "rent": 700, "spese": 100, "total": 800, "specs": ["50 m² advertised", "Fifth floor with lift · furnished", "Portal map pin approximate"], "links": [["Immobiliare", "https://www.immobiliare.it/annunci/133828874/"]], "photo": "./assets/7e16c5dd0ae350af6ce2f2324ac7c6e4dfeb90b86b033b564fe23d0fdca906a1.jpg"}, "dec3-tesa31": {"rank": 39, "addr": "Via della Tesa 31", "zone": "4 Dec link recheck · previously reviewed gallery", "rent": 650, "spese": 34, "total": 684, "specs": ["60 m² advertised", "4+4 advertised · third floor, no lift", "Autonomous gas heating · portal map pin approximate"], "links": [["Immobiliare", "https://www.immobiliare.it/annunci/135263791/"]], "photo": "./assets/9d165406723822d9bd7bbff7a46e58b7ef3936ba028fdaadb65bce6a21692e56.jpg"}, "dec3-lamarmora18": {"rank": 49, "addr": "Via Lamarmora 18", "zone": "3 Dec sweep · full detail and gallery", "rent": 700, "spese": 160, "total": 860, "specs": ["48 m² advertised", "First floor with lift · autonomous heat", "Portal map pin approximate"], "links": [["Immobiliare", "https://www.immobiliare.it/annunci/133821504/"]], "photo": "./assets/0612e0eda76b351229784e4c179a262edff88ffe7935aa81deec63ea9da40ece.jpg"}};
-  var canvas = document.querySelector('.mapcanvas');
-  if (!canvas) return;
-  var $ = function (id) { return document.getElementById(id); };
-  function money(v) { return v == null ? '\u2014' : '\u20ac' + v; }
-
-  function select(k) {
-    var d = D[k];
-    var target = canvas.querySelector('.pin[data-k="' + k + '"]');
-    if (!d || !target || target.hidden) return;
-    var all = canvas.querySelectorAll('.pin');
-    for (var i = 0; i < all.length; i++) {
-      var on = all[i].getAttribute('data-k') === k;
-      all[i].classList.toggle('is-active', on);
-      all[i].setAttribute('aria-pressed', on ? 'true' : 'false');
-    }
-    var ph = $('mp-photo');
-    if (d.photo) { ph.src = d.photo; ph.alt = d.addr; ph.hidden = false; }
-    else { ph.removeAttribute('src'); ph.hidden = true; }
-    $('mp-rank').textContent = String(d.rank).padStart(2, '0');
-    $('mp-addr').textContent = d.addr;
-    $('mp-zone').textContent = d.zone;
-    $('mp-rent').textContent = money(d.rent) + '/mo';
-    $('mp-spese').textContent = d.spese == null ? 'not published' : money(d.spese) + '/mo';
-    $('mp-total').textContent = d.total == null ? 'ask first' : money(d.total) + '/mo';
-    $('mp-total').className = d.total == null ? 'unknown' : '';
-    $('mp-specs').textContent = d.specs.join('  \u00b7  ');
-    $('mp-links').innerHTML = d.links.map(function (l) {
-      return '<a href="' + l[1] + '">' + l[0] + '</a>';
-    }).join('');
-    $('mp-jump').setAttribute('href', '#row-' + k);
-  }
-
-  // delegated: survives any re-render, and never depends on stale node references
-  canvas.addEventListener('click', function (ev) {
-    var b = ev.target.closest ? ev.target.closest('.pin') : null;
-    if (!b) return;
-    ev.preventDefault();
-    select(b.getAttribute('data-k'));
-  });
-  canvas.addEventListener('keydown', function (ev) {
-    if (ev.key !== 'Enter' && ev.key !== ' ') return;
-    var b = ev.target.closest ? ev.target.closest('.pin') : null;
-    if (!b) return;
-    ev.preventDefault();
-    select(b.getAttribute('data-k'));
-  });
-
-  // photo strip on each listing
-  document.addEventListener('click', function (ev) {
-    var t = ev.target.closest ? ev.target.closest('.thumb') : null;
-    if (!t) return;
-    var key = t.getAttribute('data-t');
-    var main = document.getElementById('shot-' + key);
-    if (!main) return;
-    main.src = t.style.backgroundImage.slice(5, -2).replace(/^["']|["']$/g, '');
-    var sibs = t.parentNode.querySelectorAll('.thumb');
-    for (var i = 0; i < sibs.length; i++) sibs[i].classList.toggle('is-on', sibs[i] === t);
-  });
-
-  window.__mapSelect = select;
-  select('dec4-late-mirti8');
-})();
-</script>
-
 <section id="shortlist">
   <h2>The shortlist</h2>
-  <p class="sectionnote"><!-- shortlist-summary:start -->54 research cards: 11 contact candidates, 20 emergency comparisons, 21 leads to verify, and 2 historical or excluded. Select a collection to change what appears on the list and map. Card numbers match map pins; they are not permanent IDs.<!-- shortlist-summary:end --></p>
+  <p class="sectionnote"><!-- shortlist-summary:start -->54 research cards: 11 contact candidates, 20 emergency comparisons, 21 leads to verify, and 2 historical or excluded. Choose a collection to change which cards appear. Sort by contact priority, price or date added.<!-- shortlist-summary:end --></p>
   <p class="sectionnote"><!-- commute-sample:start -->Timetable sample: 2027-01-19, arrive by 08:30 and return from 18:00. Bus timings include approximate walking and wait; bicycle estimates are routed with OSM data. No commute result means unknown, not unsuitable.<!-- commute-sample:end --></p>
   <div class="shortlist-sort" id="shortlist-sort" hidden>
     <label for="f-sort">Sort shortlist</label>
@@ -2020,7 +1752,7 @@ footer{
 <section>
   <details class="research-details">
     <summary>Sources &amp; limitations</summary>
-    <p>Listings documented before <b>1 November 2026</b> were moved to a local archive and are not in the public shortlist or map. A repost or a recent link check does not reset a known older date. Some retained leads have no verified original publication date.</p>
+    <p>Listings documented before <b>1 November 2026</b> were moved to a local archive and are not in the public shortlist. A repost or a recent link check does not reset a known older date. Some retained leads have no verified original publication date.</p>
     <p>The 6 December refresh found no new contact candidate. Search coverage now includes Opicina/Villa Carsia, the Karst villages and nearby municipalities. Village ads must clear the same household budget and both campus journeys. Online adverts do not confirm availability for your preferred dates, residenza or certification.</p>
     <p>Under the previous fixed-start search, five cards were removed by request and 15 were removed for short stays or for ending too early for a six-month lease from 17 January. The six-month minimum now applies from the agreed start; undisclosed durations are not confirmations. The <a href="https://prefettura.interno.gov.it/it/prefetture/trieste/ricongiungimento-familiare-cittadini-non-comunitari">Prefettura’s ricongiungimento checklist</a> counts six months from filing. Confirm whether Modulo T uses the same date and what the owner must sign. Prefer a lease with filing buffer. The <a href="https://www.comune.trieste.it/it/servizi-227101/cittadini-stranieri-extracomunitari-attestazione-di-idoneita-abitativa-210546">Comune’s procedure</a> gives a 45-day deadline, not a guaranteed turnaround. Ask early for the owner’s certification or room-by-room technical plan.</p>
     <p>4 December link audit: 18 cards with no surviving listing link were removed. Broken cross-posts were removed from 10 retained cards. A page that still opens does not confirm the flat is available.</p>
@@ -2041,7 +1773,6 @@ footer{
   'use strict';
   const $ = id => document.getElementById(id);
   const rows = [...document.querySelectorAll('.rows .row')];
-  const pins = [...document.querySelectorAll('.pin')];
   const budget = $('f-budget'), size = $('f-size'), collection = $('f-lane'), sort = $('f-sort'), empty = $('f-empty');
   const find = $('f-find'), rating = $('f-reaction');
   const storageKey = 'trieste-shortlist-ratings-v1';
@@ -2075,16 +1806,10 @@ footer{
       r.hidden = !within(r) || (rating.value !== 'all' && rating.value !== (votes.get(r.id) || 'unrated'))
         || !words.every(w=>index.get(r.id).includes(w));
     });
-    pins.forEach(p => { p.hidden = $('row-' + p.dataset.k).hidden; });
     const visible = rows.filter(r => !r.hidden);
     $('f-n').textContent = visible.length;
     $('f-tot').textContent = collection.value === 'all' ? rows.length : rows.filter(r => r.dataset.lane === collection.value).length;
     empty.hidden = visible.length !== 0;
-    const first = pins.find(p => !p.hidden);
-    const chosen = pins.find(p => p.classList.contains('is-active') && !p.hidden);
-    $('map-empty').hidden = !!first;
-    document.querySelector('.mappanel').hidden = !first;
-    if (first && !chosen) window.__mapSelect?.(first.dataset.k);
     $('f-budget-v').textContent = budget.value === budget.max ? 'any' : '€' + budget.value;
     $('f-size-v').textContent = +size.value ? size.value + ' m²' : 'any';
   }
@@ -2113,6 +1838,14 @@ footer{
   rating.addEventListener('change', update);
   rows.forEach(showVote);
   document.querySelector('.rows').addEventListener('click', event => {
+    const thumb = event.target.closest('.thumb');
+    if (thumb) {
+      const main = $('shot-' + thumb.dataset.t);
+      if (!main) return;
+      main.src = thumb.style.backgroundImage.slice(5, -2).replace(/^["']|["']$/g, '');
+      thumb.parentNode.querySelectorAll('.thumb').forEach(t => t.classList.toggle('is-on', t === thumb));
+      return;
+    }
     const button = event.target.closest('button[data-reaction]');
     if (!button) return;
     const row = button.closest('.row');

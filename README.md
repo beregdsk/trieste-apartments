@@ -1,6 +1,6 @@
 # Trieste apartment shortlist
 
-Static website for the Trieste apartment search. The page lists the most recent source coverage and distinguishes enquiry leads from historical, excluded and unverified records. Required move-in: 17 January 2027.
+Static website for the Trieste apartment search. The page lists the most recent source coverage and distinguishes enquiry leads from historical, excluded and unverified records. Move-in preference: January 2027; other starts considered.
 
 Listings and suitability are provisional; no owner has confirmed availability or legal compliance. Listing photos belong to their respective owners.
 
